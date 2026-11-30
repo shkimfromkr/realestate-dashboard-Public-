@@ -1,7 +1,422 @@
 {
-  "asOf": "2026-11-29",
-  "avg6mo": null,
-  "trades": [],
+  "asOf": "2026-11-30",
+  "avg6mo": 70339,
+  "trades": [
+    {
+      "date": "2026-11-22",
+      "area": 59.97,
+      "floor": "41",
+      "price": 72500
+    },
+    {
+      "date": "2026-11-13",
+      "area": 72.99,
+      "floor": "16",
+      "price": 75500
+    },
+    {
+      "date": "2026-11-13",
+      "area": 72.99,
+      "floor": "13",
+      "price": 83000
+    },
+    {
+      "date": "2026-11-11",
+      "area": 72.99,
+      "floor": "12",
+      "price": 82000
+    },
+    {
+      "date": "2026-11-06",
+      "area": 59.97,
+      "floor": "27",
+      "price": 72700
+    },
+    {
+      "date": "2026-10-31",
+      "area": 59.97,
+      "floor": "10",
+      "price": 71000
+    },
+    {
+      "date": "2026-10-27",
+      "area": 59.99,
+      "floor": "22",
+      "price": 69000
+    },
+    {
+      "date": "2026-10-27",
+      "area": 59.99,
+      "floor": "30",
+      "price": 69000
+    },
+    {
+      "date": "2026-10-26",
+      "area": 59.99,
+      "floor": "8",
+      "price": 70000
+    },
+    {
+      "date": "2026-10-24",
+      "area": 59.99,
+      "floor": "21",
+      "price": 68000
+    },
+    {
+      "date": "2026-10-24",
+      "area": 59.99,
+      "floor": "21",
+      "price": 68000
+    },
+    {
+      "date": "2026-10-19",
+      "area": 59.97,
+      "floor": "38",
+      "price": 75500
+    },
+    {
+      "date": "2026-10-02",
+      "area": 59.99,
+      "floor": "7",
+      "price": 67250
+    },
+    {
+      "date": "2026-09-21",
+      "area": 84.97,
+      "floor": "32",
+      "price": 93000
+    },
+    {
+      "date": "2026-09-19",
+      "area": 84.97,
+      "floor": "24",
+      "price": 93500
+    },
+    {
+      "date": "2026-09-13",
+      "area": 59.97,
+      "floor": "24",
+      "price": 74400
+    },
+    {
+      "date": "2026-09-09",
+      "area": 59.97,
+      "floor": "29",
+      "price": 71250
+    },
+    {
+      "date": "2026-08-31",
+      "area": 59.97,
+      "floor": "26",
+      "price": 74000
+    },
+    {
+      "date": "2026-08-29",
+      "area": 59.97,
+      "floor": "14",
+      "price": 70500
+    },
+    {
+      "date": "2026-08-17",
+      "area": 84.97,
+      "floor": "29",
+      "price": 93300
+    },
+    {
+      "date": "2026-08-16",
+      "area": 59.97,
+      "floor": "3",
+      "price": 70500
+    },
+    {
+      "date": "2026-08-14",
+      "area": 59.97,
+      "floor": "8",
+      "price": 71800
+    },
+    {
+      "date": "2026-08-14",
+      "area": 72.99,
+      "floor": "13",
+      "price": 84200
+    },
+    {
+      "date": "2026-08-13",
+      "area": 59.97,
+      "floor": "38",
+      "price": 70000
+    },
+    {
+      "date": "2026-08-08",
+      "area": 59.99,
+      "floor": "5",
+      "price": 67500
+    },
+    {
+      "date": "2026-08-08",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71000
+    },
+    {
+      "date": "2026-07-29",
+      "area": 59.97,
+      "floor": "6",
+      "price": 65200
+    },
+    {
+      "date": "2026-07-28",
+      "area": 84.97,
+      "floor": "12",
+      "price": 86500
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 101.99,
+      "floor": "15",
+      "price": 107000
+    },
+    {
+      "date": "2026-07-22",
+      "area": 59.99,
+      "floor": "41",
+      "price": 71000
+    },
+    {
+      "date": "2026-07-18",
+      "area": 59.99,
+      "floor": "32",
+      "price": 70000
+    },
+    {
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-15",
+      "area": 59.99,
+      "floor": "20",
+      "price": 69000
+    },
+    {
+      "date": "2026-07-14",
+      "area": 59.97,
+      "floor": "35",
+      "price": 73000
+    },
+    {
+      "date": "2026-07-11",
+      "area": 59.97,
+      "floor": "35",
+      "price": 74700
+    },
+    {
+      "date": "2026-07-11",
+      "area": 84.97,
+      "floor": "30",
+      "price": 92000
+    },
+    {
+      "date": "2026-07-09",
+      "area": 59.97,
+      "floor": "40",
+      "price": 75000
+    },
+    {
+      "date": "2026-07-06",
+      "area": 59.99,
+      "floor": "6",
+      "price": 67700
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "12",
+      "price": 72500
+    },
+    {
+      "date": "2026-07-04",
+      "area": 72.99,
+      "floor": "30",
+      "price": 84800
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "9",
+      "price": 71500
+    },
+    {
+      "date": "2026-07-01",
+      "area": 59.99,
+      "floor": "19",
+      "price": 69000
+    },
+    {
+      "date": "2026-06-29",
+      "area": 59.99,
+      "floor": "26",
+      "price": 69900
+    },
+    {
+      "date": "2026-06-29",
+      "area": 59.99,
+      "floor": "40",
+      "price": 69500
+    },
+    {
+      "date": "2026-06-29",
+      "area": 59.99,
+      "floor": "40",
+      "price": 69500
+    },
+    {
+      "date": "2026-06-27",
+      "area": 59.97,
+      "floor": "4",
+      "price": 69900
+    },
+    {
+      "date": "2026-06-27",
+      "area": 59.97,
+      "floor": "10",
+      "price": 72500
+    },
+    {
+      "date": "2026-06-24",
+      "area": 72.99,
+      "floor": "2",
+      "price": 71500
+    },
+    {
+      "date": "2026-06-24",
+      "area": 59.97,
+      "floor": "21",
+      "price": 72500
+    },
+    {
+      "date": "2026-06-24",
+      "area": 59.99,
+      "floor": "5",
+      "price": 67500
+    },
+    {
+      "date": "2026-06-24",
+      "area": 59.99,
+      "floor": "39",
+      "price": 67500
+    },
+    {
+      "date": "2026-06-24",
+      "area": 59.97,
+      "floor": "14",
+      "price": 72000
+    },
+    {
+      "date": "2026-06-22",
+      "area": 72.99,
+      "floor": "18",
+      "price": 83000
+    },
+    {
+      "date": "2026-06-19",
+      "area": 84.97,
+      "floor": "20",
+      "price": 91000
+    },
+    {
+      "date": "2026-06-16",
+      "area": 72.99,
+      "floor": "16",
+      "price": 79800
+    },
+    {
+      "date": "2026-06-13",
+      "area": 59.99,
+      "floor": "33",
+      "price": 68000
+    },
+    {
+      "date": "2026-06-12",
+      "area": 59.97,
+      "floor": "10",
+      "price": 72250
+    },
+    {
+      "date": "2026-06-11",
+      "area": 59.99,
+      "floor": "3",
+      "price": 63000
+    },
+    {
+      "date": "2026-06-09",
+      "area": 59.99,
+      "floor": "6",
+      "price": 66600
+    },
+    {
+      "date": "2026-06-09",
+      "area": 59.97,
+      "floor": "3",
+      "price": 69000
+    },
+    {
+      "date": "2026-06-06",
+      "area": 59.97,
+      "floor": "29",
+      "price": 71500
+    },
+    {
+      "date": "2026-06-06",
+      "area": 59.97,
+      "floor": "29",
+      "price": 71500
+    },
+    {
+      "date": "2026-06-06",
+      "area": 59.97,
+      "floor": "13",
+      "price": 66000
+    },
+    {
+      "date": "2026-06-05",
+      "area": 59.97,
+      "floor": "25",
+      "price": 72000
+    },
+    {
+      "date": "2026-06-05",
+      "area": 72.99,
+      "floor": "19",
+      "price": 82800
+    },
+    {
+      "date": "2026-06-04",
+      "area": 72.99,
+      "floor": "9",
+      "price": 79000
+    }
+  ],
   "listings": {
     "available": false,
     "count": 0,
@@ -9,83 +424,93 @@
   },
   "news": [
     {
-      "title": "정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 더해 건설업...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453128",
+      "title": "서울 토허제·대출 규제 풍선효과…구리·광명·하남 ‘탈서울’ 가속",
+      "link": "https://n.news.naver.com/mnews/article/011/0004687552?sid=101",
+      "date": "Mon, 30 Nov 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "[낙인점검-흥국화재] ③경영·이사회·감사 꽉 쥔 '이호진의 사람들'",
+      "link": "https://theviewers.co.kr/View.aspx?No=4330439",
+      "date": "Mon, 30 Nov 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "中서 대출 담보로 쓰인 엔비디아 블랙웰...대만은 AI 호황에 탈원전 폐...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004687421?sid=104",
+      "date": "Mon, 30 Nov 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "우리금융저축은행, 새 수장에 박종인 HR그룹장…개인금융 전문성·자산...",
+      "link": "https://www.fntimes.com/html/view.php?ud=2026112718560254867c96e79780_18",
       "date": "Sun, 29 Nov 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "은행 규제에 온투업 신용대출 10배 폭증…중저신용자 몰렸다",
-      "link": "https://www.g-enews.com/view.php?ud=20261126144718864e30fcb1ba8_1",
+      "title": "부동산·대출 규제에 금리 인상까지… '매물 3분의 1토막' 경기도 전세난...",
+      "link": "https://www.joongboo.com/news/articleView.html?idxno=363743913",
       "date": "Sun, 29 Nov 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "국민의힘 지도부 대전 집결…조작기소 특검법 반대·재판 재개 요구",
-      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401364",
-      "date": "Sat, 28 Nov 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "대전서 '이재명 탈옥법' 규탄대회 개최, 장동혁 \"재판 즉각 재개해야\"",
-      "link": "https://n.news.naver.com/mnews/article/656/0000193808?sid=100",
-      "date": "Sat, 28 Nov 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "서울 아파트 4만8000채 풀린다?…\"내 집 마련 기회, 내년 초가 적기\"",
-      "link": "https://n.news.naver.com/mnews/article/003/0014350322?sid=101",
-      "date": "Sat, 28 Nov 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "[심양섭의 정론직격] 이재명 부동산 정책, 어디서부터 잘못되었나",
-      "link": "https://www.pennmike.com/news/articleView.html?idxno=132986",
-      "date": "Sat, 28 Nov 2026",
+      "title": "현대건설, 공공지원 민간임대 '힐스테이트 회룡역파크뷰' 홍보관 운영....",
+      "link": "https://www.hg-times.com/news/articleView.html?idxno=307436",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "3.25%로 오른 기준금리… 경기도 주택시장 여파는?",
-      "link": "https://www.kyeongin.com/article/1775548",
-      "date": "Sat, 28 Nov 2026",
+      "title": "\"사장님, 집 사게 돈 좀 빌려주세요\"…은행 대출 막히자 사내대출 8000억...",
+      "link": "https://n.news.naver.com/mnews/article/448/0000654215?sid=101",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[N2 포커스] 기준금리 2년 만에 3.25%…주택시장 권역별 차별화 짙어진다",
-      "link": "https://www.news2day.co.kr/article/20261127500295",
-      "date": "Sat, 28 Nov 2026",
+      "title": "현대건설, 의정부 '힐스테이트 회룡역파크뷰' 공공지원 민간임대 홍보관...",
+      "link": "https://www.newspim.com/news/view/20261130000457",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "취약층 흔드는 고금리…중기 대출 연체율 두 배, 보험계약대출 잔액 3조...",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057424?sid=101",
-      "date": "Sat, 28 Nov 2026",
+      "title": "현대건설, '힐스테이트 회룡역파크뷰' 홍보관 운영…\"호원동 첫 힐스테...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=758833",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "'힐스테이트 회룡역파크뷰' 공공지원 민간임대 알린다",
-      "link": "https://n.news.naver.com/mnews/article/648/0000053057?sid=101",
-      "date": "Fri, 27 Nov 2026",
+      "title": "현대건설, 의정부 '힐스테이트 회룡역파크뷰' 임대 홍보관 운영",
+      "link": "https://n.news.naver.com/mnews/article/215/0001274399?sid=101",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "부산시, 주택 인허가 67.7% 급감…금융·세제 등 지방 맞춤형 주택정책...",
-      "link": "http://www.ikld.kr/news/articleView.html?idxno=344938",
-      "date": "Sat, 28 Nov 2026",
+      "title": "연 5% 육박 주담대 금리 …중기대출과 역전 폭 '역대 최대'",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68668",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "부산시, 주택시장 회복 총력…시민 삶의 질 높인다",
-      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90386",
-      "date": "Fri, 27 Nov 2026",
+      "title": "벼랑 끝 지역 주택시장 살릴 ‘특단 정책’ 하루가 급하다",
+      "link": "https://n.news.naver.com/mnews/article/082/0001409503?sid=101",
+      "date": "Sun, 29 Nov 2026",
       "keyword": "스트레스 DSR"
     }
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-11-22 59㎡ 41층 7억 2,500만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-11-06 59㎡ 27층 7억 2,700만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-10-31 59㎡ 10층 7억 1,000만 실거래 등록"
     }
   ]
 }
