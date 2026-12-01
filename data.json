@@ -1,12 +1,18 @@
 {
-  "asOf": "2026-11-30",
-  "avg6mo": 70339,
+  "asOf": "2026-12-01",
+  "avg6mo": 70852,
   "trades": [
     {
       "date": "2026-11-22",
       "area": 59.97,
       "floor": "41",
       "price": 72500
+    },
+    {
+      "date": "2026-11-17",
+      "area": 59.97,
+      "floor": "16",
+      "price": 71800
     },
     {
       "date": "2026-11-13",
@@ -271,150 +277,6 @@
       "area": 59.99,
       "floor": "19",
       "price": 69000
-    },
-    {
-      "date": "2026-06-29",
-      "area": 59.99,
-      "floor": "26",
-      "price": 69900
-    },
-    {
-      "date": "2026-06-29",
-      "area": 59.99,
-      "floor": "40",
-      "price": 69500
-    },
-    {
-      "date": "2026-06-29",
-      "area": 59.99,
-      "floor": "40",
-      "price": 69500
-    },
-    {
-      "date": "2026-06-27",
-      "area": 59.97,
-      "floor": "4",
-      "price": 69900
-    },
-    {
-      "date": "2026-06-27",
-      "area": 59.97,
-      "floor": "10",
-      "price": 72500
-    },
-    {
-      "date": "2026-06-24",
-      "area": 72.99,
-      "floor": "2",
-      "price": 71500
-    },
-    {
-      "date": "2026-06-24",
-      "area": 59.97,
-      "floor": "21",
-      "price": 72500
-    },
-    {
-      "date": "2026-06-24",
-      "area": 59.99,
-      "floor": "5",
-      "price": 67500
-    },
-    {
-      "date": "2026-06-24",
-      "area": 59.99,
-      "floor": "39",
-      "price": 67500
-    },
-    {
-      "date": "2026-06-24",
-      "area": 59.97,
-      "floor": "14",
-      "price": 72000
-    },
-    {
-      "date": "2026-06-22",
-      "area": 72.99,
-      "floor": "18",
-      "price": 83000
-    },
-    {
-      "date": "2026-06-19",
-      "area": 84.97,
-      "floor": "20",
-      "price": 91000
-    },
-    {
-      "date": "2026-06-16",
-      "area": 72.99,
-      "floor": "16",
-      "price": 79800
-    },
-    {
-      "date": "2026-06-13",
-      "area": 59.99,
-      "floor": "33",
-      "price": 68000
-    },
-    {
-      "date": "2026-06-12",
-      "area": 59.97,
-      "floor": "10",
-      "price": 72250
-    },
-    {
-      "date": "2026-06-11",
-      "area": 59.99,
-      "floor": "3",
-      "price": 63000
-    },
-    {
-      "date": "2026-06-09",
-      "area": 59.99,
-      "floor": "6",
-      "price": 66600
-    },
-    {
-      "date": "2026-06-09",
-      "area": 59.97,
-      "floor": "3",
-      "price": 69000
-    },
-    {
-      "date": "2026-06-06",
-      "area": 59.97,
-      "floor": "29",
-      "price": 71500
-    },
-    {
-      "date": "2026-06-06",
-      "area": 59.97,
-      "floor": "29",
-      "price": 71500
-    },
-    {
-      "date": "2026-06-06",
-      "area": 59.97,
-      "floor": "13",
-      "price": 66000
-    },
-    {
-      "date": "2026-06-05",
-      "area": 59.97,
-      "floor": "25",
-      "price": 72000
-    },
-    {
-      "date": "2026-06-05",
-      "area": 72.99,
-      "floor": "19",
-      "price": 82800
-    },
-    {
-      "date": "2026-06-04",
-      "area": 72.99,
-      "floor": "9",
-      "price": 79000
     }
   ],
   "listings": {
@@ -424,75 +286,75 @@
   },
   "news": [
     {
-      "title": "서울 토허제·대출 규제 풍선효과…구리·광명·하남 ‘탈서울’ 가속",
-      "link": "https://n.news.naver.com/mnews/article/011/0004687552?sid=101",
-      "date": "Mon, 30 Nov 2026",
+      "title": "부동산 버블 붕괴 대비보다 더 급한 것 [세상읽기]",
+      "link": "https://n.news.naver.com/mnews/article/028/0002834879?sid=110",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[낙인점검-흥국화재] ③경영·이사회·감사 꽉 쥔 '이호진의 사람들'",
-      "link": "https://theviewers.co.kr/View.aspx?No=4330439",
-      "date": "Mon, 30 Nov 2026",
+      "title": "대출 규제에도…20대만 주담대 늘었다",
+      "link": "https://n.news.naver.com/mnews/article/009/0005771757?sid=101",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "中서 대출 담보로 쓰인 엔비디아 블랙웰...대만은 AI 호황에 탈원전 폐...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004687421?sid=104",
-      "date": "Mon, 30 Nov 2026",
+      "title": "2억 빚지고 시작하는 청춘, 부모님 주담대 추월했다…“내집인지 은행집...",
+      "link": "https://n.news.naver.com/mnews/article/009/0005771623?sid=101",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "우리금융저축은행, 새 수장에 박종인 HR그룹장…개인금융 전문성·자산...",
-      "link": "https://www.fntimes.com/html/view.php?ud=2026112718560254867c96e79780_18",
-      "date": "Sun, 29 Nov 2026",
+      "title": "【공시 모니터링】BNK금융그룹, 금융배출량 7.6% 줄였지만…산정 대상은...",
+      "link": "https://www.impacton.net/news/articleView.html?idxno=30570",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "부동산·대출 규제에 금리 인상까지… '매물 3분의 1토막' 경기도 전세난...",
-      "link": "https://www.joongboo.com/news/articleView.html?idxno=363743913",
-      "date": "Sun, 29 Nov 2026",
+      "title": "부산고법, '무자본 갭투자 '방식 오피스텔 사들여 117억 상당 편취 전 부...",
+      "link": "https://www.lawissue.co.kr/view.php?ud=2026120109225429279a8c8bf58f_12",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "현대건설, 공공지원 민간임대 '힐스테이트 회룡역파크뷰' 홍보관 운영....",
-      "link": "https://www.hg-times.com/news/articleView.html?idxno=307436",
-      "date": "Mon, 30 Nov 2026",
+      "title": "사내대출 규제한다더니 손 놓은 금융위·금감원",
+      "link": "http://www.newstomato.com/ReadNews.aspx?no=1322569&inflow=N",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "\"사장님, 집 사게 돈 좀 빌려주세요\"…은행 대출 막히자 사내대출 8000억...",
-      "link": "https://n.news.naver.com/mnews/article/448/0000654215?sid=101",
-      "date": "Mon, 30 Nov 2026",
+      "title": "서울 아파트 입주 4000가구 줄어든다… 내년 수도권 전셋값 3~4% 상승 전...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001208615?sid=101",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "현대건설, 의정부 '힐스테이트 회룡역파크뷰' 공공지원 민간임대 홍보관...",
-      "link": "https://www.newspim.com/news/view/20261130000457",
-      "date": "Mon, 30 Nov 2026",
+      "title": "내년 서울 집값 3% 이하 상승 전망…건설투자는 6년 만에 반등",
+      "link": "https://www.ajunews.com/view/20261201151607450",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "현대건설, '힐스테이트 회룡역파크뷰' 홍보관 운영…\"호원동 첫 힐스테...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758833",
-      "date": "Mon, 30 Nov 2026",
+      "title": "현대건설, 의정부 '힐스테이트 회룡역파크뷰' 공공지원 민간임대 909가구...",
+      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120782",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "현대건설, 의정부 '힐스테이트 회룡역파크뷰' 임대 홍보관 운영",
-      "link": "https://n.news.naver.com/mnews/article/215/0001274399?sid=101",
-      "date": "Mon, 30 Nov 2026",
+      "title": "[아침저널] 이언주 \"법관 대표들 우려 원론적으로 이해...'韓 판결' 묻히...",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121985",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "연 5% 육박 주담대 금리 …중기대출과 역전 폭 '역대 최대'",
-      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68668",
-      "date": "Mon, 30 Nov 2026",
+      "title": "[부동산소식] 대구 부동산시장 정상화에 대한 기대감?",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122060",
+      "date": "Tue, 01 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "벼랑 끝 지역 주택시장 살릴 ‘특단 정책’ 하루가 급하다",
-      "link": "https://n.news.naver.com/mnews/article/082/0001409503?sid=101",
-      "date": "Sun, 29 Nov 2026",
+      "title": "서울 집값 잡겠다고…대구 '다 짓고도 빈집' 3055가구",
+      "link": "https://n.news.naver.com/mnews/article/088/0001043145?sid=101",
+      "date": "Mon, 30 Nov 2026",
       "keyword": "스트레스 DSR"
     }
   ],
@@ -500,17 +362,12 @@
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-11-22 59㎡ 41층 7억 2,500만 실거래 등록"
+      "text": "2026-11-17 59㎡ 16층 7억 1,800만 실거래 등록"
     },
     {
       "kind": "up",
-      "tag": "신규 거래",
-      "text": "2026-11-06 59㎡ 27층 7억 2,700만 실거래 등록"
-    },
-    {
-      "kind": "up",
-      "tag": "신규 거래",
-      "text": "2026-10-31 59㎡ 10층 7억 1,000만 실거래 등록"
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 339만 → 7억 852만 (+513만)"
     }
   ]
 }
