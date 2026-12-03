@@ -1,7 +1,13 @@
 {
-  "asOf": "2026-12-02",
-  "avg6mo": 70852,
+  "asOf": "2026-12-03",
+  "avg6mo": 70901,
   "trades": [
+    {
+      "date": "2026-11-28",
+      "area": 59.97,
+      "floor": "12",
+      "price": 71500
+    },
     {
       "date": "2026-11-22",
       "area": 59.97,
@@ -25,6 +31,12 @@
       "area": 72.99,
       "floor": "13",
       "price": 83000
+    },
+    {
+      "date": "2026-11-12",
+      "area": 59.97,
+      "floor": "13",
+      "price": 71950
     },
     {
       "date": "2026-11-11",
@@ -286,83 +298,93 @@
   },
   "news": [
     {
-      "title": "Fintertech, XRP 담보 엔화 대출 시작…LTV 30%, 담보 66.7% 더 필요",
-      "link": "https://www.wikitree.co.kr/articles/1179883",
+      "title": "자산 양극화, 정부 탓인가 시장 탓인가",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292776",
       "date": "Thu, 03 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[매크로 인사이트] 유신익 박사 “美 데이터센터 인허가법(BAJA) 하원 절...",
-      "link": "https://n.news.naver.com/mnews/article/215/0001274753?sid=101",
-      "date": "Wed, 02 Dec 2026",
+      "title": "강남 3구 10주 넘게 내리더니…서울 아파트값, 1년 10개월만 하락 전환",
+      "link": "https://n.news.naver.com/mnews/article/002/0002468887?sid=101",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "가계대출 규제에도 은행 대출 두 달째 증가…정책 실효성 의문",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431369",
-      "date": "Wed, 02 Dec 2026",
+      "title": "아파트값 94주간 18.4% 오른 뒤 반전… 장기 하락은 '글쎄'",
+      "link": "https://n.news.naver.com/mnews/article/014/0005614120?sid=101",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "캐피탈 렌탈 한도 완화 의견수렴 오늘 마감…근거 보고서는 비공개",
-      "link": "https://www.greened.kr/news/articleView.html?idxno=356169",
-      "date": "Wed, 02 Dec 2026",
+      "title": "[인터뷰] 정유신 넥스체인지 대표 \"소수 대기업만의 리그 끝낸다…비정...",
+      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294174",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[진단_저축은행 ⑪유니온저축은행] 비용 감소로 흑자 유지... 배당정책과...",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517430",
-      "date": "Wed, 02 Dec 2026",
+      "title": "카카오·케이·토스, 어디를 선택할까··· 숫자로 본 인뱅 3사 경쟁력",
+      "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308246",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[이슈플러스] 요구불예금 5개월 새 63조 감소…은행권 ‘자본배분 딜레...",
-      "link": "https://www.sentv.co.kr/article/view/sentv202612020113",
-      "date": "Wed, 02 Dec 2026",
+      "title": "[사설] 미분양 그늘 걷히지 않은 대구, 지역에 맞는 해법 절실",
+      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567277",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "대출 규제·고금리에…부산 아파트값 약세, 전세가 강세",
-      "link": "https://n.news.naver.com/mnews/article/658/0000162903?sid=101",
-      "date": "Wed, 02 Dec 2026",
+      "title": "[위클리오늘] 5대 은행 가계대출 7조2500억 증가···총량 7조 넘어 내년...",
+      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804448",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "서울 기침에 대구는 얼어 죽는다…악성 미분양 1위, 3000가구 돌파",
-      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202805.html",
-      "date": "Wed, 02 Dec 2026",
+      "title": "[사사건건] 95주 만에 하락 전환…정부 ‘약발’ 먹히나?",
+      "link": "https://n.news.naver.com/mnews/article/056/0012306411?sid=101",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[뉴스토마토프라임] 대출 총량규제 피해자를 찾습니다",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1322780&inflow=N",
-      "date": "Wed, 02 Dec 2026",
+      "title": "금리 부담 커지자 분양시장 주목…평택지제역 일대 거래 증가",
+      "link": "https://www.lawissue.co.kr/view.php?ud=20261203153549789767191f6c6e_12",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "워런 버핏, 조강지처가 소개한 두번째 부인과 평생 거주한 저택은 얼마...",
-      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202244.html",
-      "date": "Wed, 02 Dec 2026",
+      "title": "[청약통장 무용론上] 당첨돼도 살 수 없다…가입자 이탈 가속",
+      "link": "https://www.asiatime.co.kr/article/20261203500363",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "은행·디지털자산 '맑음' vs 카드·저축은행 '흐림'…원화 스테이블코인...",
-      "link": "https://www.greened.kr/news/articleView.html?idxno=356147",
-      "date": "Wed, 02 Dec 2026",
+      "title": "집값 폭락해도 금리 치솟으면 내 집 마련 어렵다 ... \"금리가 경제 베어...",
+      "link": "http://www.queen.co.kr/news/articleView.html?idxno=467308",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "반도체 웃고 스마트폰·카드 운다…\"AI·고금리 파고 속 사업 재편 시급...",
-      "link": "https://n.news.naver.com/mnews/article/018/0006418797?sid=101",
-      "date": "Wed, 02 Dec 2026",
+      "title": "\"금리라는 칼날은 모두를 벨 것\"…고금리 시대 내 집 마련 '비관론' 눈길",
+      "link": "https://n.news.naver.com/mnews/article/421/0009323774?sid=101",
+      "date": "Thu, 03 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-11-28 59㎡ 12층 7억 1,500만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-11-12 59㎡ 13층 7억 1,950만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 852만 → 7억 901만 (+49만)"
     }
   ]
 }
