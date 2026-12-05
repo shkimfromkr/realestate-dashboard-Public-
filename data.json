@@ -1,12 +1,18 @@
 {
-  "asOf": "2026-12-04",
-  "avg6mo": 70901,
+  "asOf": "2026-12-05",
+  "avg6mo": 70904,
   "trades": [
     {
       "date": "2026-11-28",
       "area": 59.97,
       "floor": "12",
       "price": 71500
+    },
+    {
+      "date": "2026-11-26",
+      "area": 59.97,
+      "floor": "8",
+      "price": 71000
     },
     {
       "date": "2026-11-22",
@@ -298,6 +304,24 @@
   },
   "news": [
     {
+      "title": "[韓경제 아킬레스건](73) 부동산 신화와 자원 배분의 왜곡 : 기술 투자가...",
+      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82813",
+      "date": "Sat, 05 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
+      "link": "https://n.news.naver.com/mnews/article/366/0001209580?sid=101",
+      "date": "Sat, 05 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "\"소득명세서 뽑아오세요\"…강남 아파트 사려다 벌어진 일",
+      "link": "https://n.news.naver.com/mnews/article/015/0005362099?sid=101",
+      "date": "Fri, 04 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
       "title": "[4대 은행장 인사 해부③] 자본시장·AI·기업금융⋯차기 리더들 2027년 ...",
       "link": "https://n.news.naver.com/mnews/article/031/0001081404?sid=101",
       "date": "Fri, 04 Dec 2026",
@@ -310,22 +334,16 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "몸집 줄이던 페퍼저축은행, 다시 대출 확대 … 15분기 적자 고리 끊을까",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450120.html",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "부동산 대출 규제"
+      "title": "[이슈] 서울 아파트값 '94주 상승세' 꺾였지만…실수요자 부담 여전",
+      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368495",
+      "date": "Sat, 05 Dec 2026",
+      "keyword": "DSR 규제"
     },
     {
-      "title": "[칼럼] 데이터센터 금융, 간과한 것은 없나",
-      "link": "https://www.raonnews.com/news/article.html?no=63333",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "금융지주, 생산적 금융 '부작용' 지우고 '정책 효과' 부각",
-      "link": "https://n.news.naver.com/mnews/article/648/0000053255?sid=101",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "부동산 대출 규제"
+      "title": "금리·대출규제 이중고…내 집 마련 방식도 달라졌다",
+      "link": "https://n.news.naver.com/mnews/article/119/0003162953?sid=101",
+      "date": "Sat, 05 Dec 2026",
+      "keyword": "DSR 규제"
     },
     {
       "title": "고금리 쇼크가 부른 부동산 역설…집값 30% 하락해도 서민 내 집 마련은...",
@@ -340,16 +358,10 @@
       "keyword": "DSR 규제"
     },
     {
-      "title": "중금리 시장 보폭 넓히는 여전업계… 중신용 고객층 넓힌다",
-      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732792",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
       "title": "북수원 테크노밸리 개발 추진…'수원이목지구 디에트르 더 리체' 1·2차 ...",
       "link": "https://www.nongup.net/news/articleView.html?idxno=34128",
       "date": "Fri, 04 Dec 2026",
-      "keyword": "DSR 규제"
+      "keyword": "스트레스 DSR"
     },
     {
       "title": "집값 30% 빠져도 '그림의 떡'…고금리가 부른 부동산 부의 양극화",
@@ -358,23 +370,22 @@
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "[분양 NOW] 롯데건설·대광건영·동일토건·라온건설",
-      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195797",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "송도 아파트"
-    },
-    {
-      "title": "'미우새' 임원희 \"대학 CC 해봤다\" 고백→동기 신동엽은 갸우뚱…뜻밖의...",
-      "link": "https://m.entertain.naver.com/article/416/0000328502",
-      "date": "Fri, 04 Dec 2026",
+      "title": "아파트 대체재로 팔린 생숙, 오피스텔로 바뀌는 이유",
+      "link": "https://n.news.naver.com/mnews/article/293/0000094326?sid=101",
+      "date": "Sat, 05 Dec 2026",
       "keyword": "송도 아파트"
     }
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-11-26 59㎡ 8층 7억 1,000만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 901만 → 7억 904만 (+3만)"
     }
   ]
 }
