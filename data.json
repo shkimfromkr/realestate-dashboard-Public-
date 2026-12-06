@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "avg6mo": 70904,
   "trades": [
     {
@@ -334,6 +334,24 @@
       "keyword": "부동산 대출 규제"
     },
     {
+      "title": "소득·신용 문제없어도 대출 막힐라… 연말 내 집 마련 복병",
+      "link": "https://m.skyedaily.com/news_view.html?ID=315778",
+      "date": "Sun, 06 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "이자는 오르고 대출 문턱은 높아지고…15억원 이하로 수요 쏠림",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026120413574781965",
+      "date": "Sun, 06 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[밸류메이커] 함영진 우리은행 랩장 \"부동산도 자산관리 영역···보유보...",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723018",
+      "date": "Sun, 06 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
       "title": "[이슈] 서울 아파트값 '94주 상승세' 꺾였지만…실수요자 부담 여전",
       "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368495",
       "date": "Sat, 05 Dec 2026",
@@ -349,43 +367,20 @@
       "title": "고금리 쇼크가 부른 부동산 역설…집값 30% 하락해도 서민 내 집 마련은...",
       "link": "https://www.widedaily.com/news/articleView.html?idxno=305704",
       "date": "Fri, 04 Dec 2026",
-      "keyword": "DSR 규제"
+      "keyword": "스트레스 DSR"
     },
     {
       "title": "집값 내려도 못 산다…고금리가 키우는 부의 양극화",
       "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200692",
       "date": "Fri, 04 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "북수원 테크노밸리 개발 추진…'수원이목지구 디에트르 더 리체' 1·2차 ...",
-      "link": "https://www.nongup.net/news/articleView.html?idxno=34128",
-      "date": "Fri, 04 Dec 2026",
       "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "집값 30% 빠져도 '그림의 떡'…고금리가 부른 부동산 부의 양극화",
-      "link": "https://n.news.naver.com/mnews/article/003/0014363042?sid=101",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "아파트 대체재로 팔린 생숙, 오피스텔로 바뀌는 이유",
-      "link": "https://n.news.naver.com/mnews/article/293/0000094326?sid=101",
-      "date": "Sat, 05 Dec 2026",
-      "keyword": "송도 아파트"
     }
   ],
   "alerts": [
     {
-      "kind": "up",
-      "tag": "신규 거래",
-      "text": "2026-11-26 59㎡ 8층 7억 1,000만 실거래 등록"
-    },
-    {
-      "kind": "up",
-      "tag": "평균 ▲",
-      "text": "59㎡ 6개월 평균 7억 901만 → 7억 904만 (+3만)"
+      "kind": "note",
+      "tag": "안정",
+      "text": "지난 확인 이후 신규 거래·변동 없음"
     }
   ]
 }
