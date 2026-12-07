@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "avg6mo": 70904,
   "trades": [
     {
@@ -304,6 +304,12 @@
   },
   "news": [
     {
+      "title": "조 단위로 벌었는데 먹고 살 걱정…은행 수익지표 6개월째 추락중",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774139?sid=101",
+      "date": "Mon, 07 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
       "title": "[韓경제 아킬레스건](73) 부동산 신화와 자원 배분의 왜곡 : 기술 투자가...",
       "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82813",
       "date": "Sat, 05 Dec 2026",
@@ -328,51 +334,45 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[함영진의 부동산화수분] 내년 주택시장은?…'구매력·임대차시장' 주목",
-      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196984",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "소득·신용 문제없어도 대출 막힐라… 연말 내 집 마련 복병",
-      "link": "https://m.skyedaily.com/news_view.html?ID=315778",
-      "date": "Sun, 06 Dec 2026",
+      "title": "장동혁 \"대출 총량규제 근거 없어…청년·실수요자 보호장치 만들 것\"",
+      "link": "https://n.news.naver.com/mnews/article/421/0009330336?sid=100",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "이자는 오르고 대출 문턱은 높아지고…15억원 이하로 수요 쏠림",
-      "link": "https://www.newsway.co.kr/news/view?ud=2026120413574781965",
-      "date": "Sun, 06 Dec 2026",
+      "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때...",
+      "link": "https://n.news.naver.com/mnews/article/023/0004013865?sid=101",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[밸류메이커] 함영진 우리은행 랩장 \"부동산도 자산관리 영역···보유보...",
-      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723018",
-      "date": "Sun, 06 Dec 2026",
+      "title": "에누리 없는 대출규제, 법적 근거는?... 국힘, 헌법소원 추진",
+      "link": "https://www.lawtv.kr/news/articleView.html?idxno=61629",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[이슈] 서울 아파트값 '94주 상승세' 꺾였지만…실수요자 부담 여전",
-      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368495",
-      "date": "Sat, 05 Dec 2026",
+      "title": "가계대출 관리 목표 맞춰가는데… 내년에도 대출 문턱 높을 듯",
+      "link": "https://n.news.naver.com/mnews/article/366/0001209764?sid=101",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "금리·대출규제 이중고…내 집 마련 방식도 달라졌다",
-      "link": "https://n.news.naver.com/mnews/article/119/0003162953?sid=101",
-      "date": "Sat, 05 Dec 2026",
+      "title": "\"가계대출 막히자 사장님 잡았다\"..인뱅 기업대출 9조원 넘었다",
+      "link": "https://n.news.naver.com/mnews/article/014/0005615027?sid=101",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "고금리 쇼크가 부른 부동산 역설…집값 30% 하락해도 서민 내 집 마련은...",
-      "link": "https://www.widedaily.com/news/articleView.html?idxno=305704",
-      "date": "Fri, 04 Dec 2026",
+      "title": "지방 미분양 5만 가구 재돌파…가격 괴리에 CR리츠·LH '공회전'",
+      "link": "https://www.g-enews.com/view.php?ud=202612070821057952d6c92cbcc5_1",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "집값 내려도 못 산다…고금리가 키우는 부의 양극화",
-      "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200692",
-      "date": "Fri, 04 Dec 2026",
+      "title": "[경제 직썰] 총량 규제에 닫힌 은행 창구…연말 내 집 마련 '우회로' 찾...",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=155713",
+      "date": "Mon, 07 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
