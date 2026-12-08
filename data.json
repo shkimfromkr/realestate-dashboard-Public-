@@ -1,7 +1,13 @@
 {
-  "asOf": "2026-12-07",
-  "avg6mo": 70904,
+  "asOf": "2026-12-08",
+  "avg6mo": 70934,
   "trades": [
+    {
+      "date": "2026-12-05",
+      "area": 59.97,
+      "floor": "20",
+      "price": 72000
+    },
     {
       "date": "2026-11-28",
       "area": 59.97,
@@ -304,83 +310,88 @@
   },
   "news": [
     {
-      "title": "조 단위로 벌었는데 먹고 살 걱정…은행 수익지표 6개월째 추락중",
-      "link": "https://n.news.naver.com/mnews/article/009/0005774139?sid=101",
+      "title": "강준현 의원, '부동산 PF 부당 연대보증 피해구제 및 제도 개선 정책토...",
+      "link": "https://www.newstnt.com/news/articleView.html?idxno=732885",
+      "date": "Tue, 08 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "지대수탈의 제국: 미국 패권의 쇠퇴와 대안적 세계질서",
+      "link": "https://newscham.net/130275/",
+      "date": "Tue, 08 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "\"주식피해 구제에 공적자금 투입해야\" 정청래 주장 파문",
+      "link": "https://www.wikitree.co.kr/articles/1181308",
+      "date": "Tue, 08 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "마이다스, 대체투자 블라인드펀드 '릴레이 출격'…10조 목표 본궤도",
+      "link": "https://n.news.naver.com/mnews/article/293/0000094404?sid=101",
+      "date": "Tue, 08 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "부동산 PF 부당 연대보증, 제재 넘어 피해구제로…강준현 의원, 정책토...",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000786",
       "date": "Mon, 07 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[韓경제 아킬레스건](73) 부동산 신화와 자원 배분의 왜곡 : 기술 투자가...",
-      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82813",
-      "date": "Sat, 05 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
-      "link": "https://n.news.naver.com/mnews/article/366/0001209580?sid=101",
-      "date": "Sat, 05 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "\"소득명세서 뽑아오세요\"…강남 아파트 사려다 벌어진 일",
-      "link": "https://n.news.naver.com/mnews/article/015/0005362099?sid=101",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "[4대 은행장 인사 해부③] 자본시장·AI·기업금융⋯차기 리더들 2027년 ...",
-      "link": "https://n.news.naver.com/mnews/article/031/0001081404?sid=101",
-      "date": "Fri, 04 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "장동혁 \"대출 총량규제 근거 없어…청년·실수요자 보호장치 만들 것\"",
-      "link": "https://n.news.naver.com/mnews/article/421/0009330336?sid=100",
-      "date": "Mon, 07 Dec 2026",
+      "title": "시행 3주 앞 주담대 자본규제 '깜깜'…은행 현장 \"내려온 것 없어 하던 ...",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219775",
+      "date": "Tue, 08 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때...",
-      "link": "https://n.news.naver.com/mnews/article/023/0004013865?sid=101",
-      "date": "Mon, 07 Dec 2026",
+      "title": "법에 없는 은행 ‘대출총량제’…헌재 심판대 오르나",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774753?sid=101",
+      "date": "Tue, 08 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "에누리 없는 대출규제, 법적 근거는?... 국힘, 헌법소원 추진",
-      "link": "https://www.lawtv.kr/news/articleView.html?idxno=61629",
-      "date": "Mon, 07 Dec 2026",
+      "title": "[현장에서] 코리아 풋의 '대전환'",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448477",
+      "date": "Tue, 08 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "가계대출 관리 목표 맞춰가는데… 내년에도 대출 문턱 높을 듯",
-      "link": "https://n.news.naver.com/mnews/article/366/0001209764?sid=101",
-      "date": "Mon, 07 Dec 2026",
+      "title": "[15억의 경계선]① 공덕 18억 접고 자양 14억8천… 15억 턱밑으로 몰린 ...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001210029?sid=101",
+      "date": "Tue, 08 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "\"가계대출 막히자 사장님 잡았다\"..인뱅 기업대출 9조원 넘었다",
-      "link": "https://n.news.naver.com/mnews/article/014/0005615027?sid=101",
-      "date": "Mon, 07 Dec 2026",
+      "title": "집은커녕 월세·생활비도 막막…저소득층 급전 신용대출 32% 늘었다",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774667?sid=101",
+      "date": "Tue, 08 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "지방 미분양 5만 가구 재돌파…가격 괴리에 CR리츠·LH '공회전'",
-      "link": "https://www.g-enews.com/view.php?ud=202612070821057952d6c92cbcc5_1",
+      "title": "부동산학 교수가 말하는 '대구 미분양' 줄지 않는 이유는?",
+      "link": "https://n.news.naver.com/mnews/article/079/0004217818?sid=102",
       "date": "Mon, 07 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "[경제 직썰] 총량 규제에 닫힌 은행 창구…연말 내 집 마련 '우회로' 찾...",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=155713",
+      "title": "\"신용대출로 버틴다\"… 저소득층 빚 32%↑",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774559?sid=101",
       "date": "Mon, 07 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-05 59㎡ 20층 7억 2,000만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 904만 → 7억 934만 (+30만)"
     }
   ]
 }
