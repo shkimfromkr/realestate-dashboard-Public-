@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10",
-  "avg6mo": 70934,
+  "asOf": "2026-12-11",
+  "avg6mo": 70933,
   "trades": [
     {
       "date": "2026-12-05",
@@ -13,6 +13,12 @@
       "area": 59.97,
       "floor": "12",
       "price": 71500
+    },
+    {
+      "date": "2026-11-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 70900
     },
     {
       "date": "2026-11-26",
@@ -310,83 +316,88 @@
   },
   "news": [
     {
-      "title": "대출금 4억 초과 ·집값 15억 이상 주담대 규제 강화",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323728&inflow=N",
-      "date": "Thu, 10 Dec 2026",
+      "title": "[도마 위 대출총량제下] 묶어도, 풀어도 문제···차주별 DSR 등 대안 부...",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645607",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "고강도 규제에도 끄떡없는 초고가 주택시장… 검증된 하이엔드 ‘브라...",
-      "link": "https://n.news.naver.com/mnews/article/277/0005854862?sid=101",
-      "date": "Thu, 10 Dec 2026",
+      "title": "삼성화재, ‘비대면 원스톱 주택담보대출’ 도입 검토",
+      "link": "https://n.news.naver.com/mnews/article/016/0002735932?sid=101",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "AI 다음은 '돈줄'과 '전력'…글로벌 운용사 누빈의 2027년 투자법",
-      "link": "https://n.news.naver.com/mnews/article/018/0006423520?sid=101",
-      "date": "Thu, 10 Dec 2026",
+      "title": "[DQN] 교보SBI저축은행, 가계대출 늘리며 연체율 최저…한국투자저축은...",
+      "link": "https://www.fntimes.com/html/view.php?ud=2026121014114636297c96e79780_18",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "대통령의 버블붕괴론이 진짜 무서운 이유..\"주식 반토막, 다음은 부동산...",
-      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121002520.html",
-      "date": "Thu, 10 Dec 2026",
+      "title": "美 연준, 만장일치로 금리 0.25%P 인상…한미 금리차 1%P",
+      "link": "https://n.news.naver.com/mnews/article/011/0004691884?sid=101",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "누빈운용 “내년 부동산 투자 적기…AI 2차 수혜 분야 주목”",
-      "link": "https://n.news.naver.com/mnews/article/015/0005364241?sid=101",
-      "date": "Thu, 10 Dec 2026",
+      "title": "고금리 특수 끝나나 … 환율·금리 변곡점에 선 은행권",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150115.html",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[심층분석] 고가주택, 고액대출, 다주택자…내년 주담대 더 까다로워진...",
-      "link": "https://www.tfmedia.co.kr/news/article.html?no=209649",
-      "date": "Thu, 10 Dec 2026",
+      "title": "고위험 주담대 4배 가중치에도 자본비율 0.03%p↓…금융당국의 취급 억...",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371840",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "금융 당국, 고액 주담대 문턱 높인다‥위험 가중치 최대 4배 적용",
-      "link": "https://n.news.naver.com/mnews/article/214/0001541332?sid=101",
-      "date": "Thu, 10 Dec 2026",
+      "title": "은행들 주담대·전세대출 금리 인하…가계대출 금리 향방은",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2124022",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "금융당국, 고가주택·고액 주담대 조인다… 은행도 자본확충 해야",
-      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003103",
-      "date": "Thu, 10 Dec 2026",
+      "title": "\"정책모기지 금리, 일반 주담대보다 높다\"…보금자리론 판매 급감",
+      "link": "https://www.mediapen.com/news/view/1144124",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "고액·고DSR 주담대 위험가중치 3배…고가주택은 최대 4배",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103013",
-      "date": "Thu, 10 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "내년 14억 아파트 주담대 1억 이상 줄어… 은행 위험가중치 최대 4배",
-      "link": "https://n.news.naver.com/mnews/article/014/0005617548?sid=101",
-      "date": "Thu, 10 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "25억 초과 주담대 위험가중치 4배로...기존 잔액까지 조인다",
-      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108722",
-      "date": "Thu, 10 Dec 2026",
+      "title": "잔금 마련 막막한 수분양자…집단대출 늘어도 아파트 입주 지연",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306347",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "삼성물산 주거 플랫폼 ‘홈닉’, 도입 건설사 25곳…대광로제비앙도 합...",
-      "link": "https://www.todayeconomic.com/news/article.html?no=33229",
-      "date": "Thu, 10 Dec 2026",
+      "title": "11월 가계대출 5.8조원 증가, 집단대출이 주담대 밀어올려",
+      "link": "http://www.press9.kr/news/articleView.html?idxno=88203",
+      "date": "Fri, 11 Dec 2026",
+      "keyword": "스트레스 DSR"
+    },
+    {
+      "title": "11월 가계대출 5.8조원 증가…주담대는 오히려 확대",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69340",
+      "date": "Fri, 11 Dec 2026",
+      "keyword": "스트레스 DSR"
+    },
+    {
+      "title": "폐가로 방치됐는데 사람은 사는...사고 터지면 책임은 누가? [여기잇슈...",
+      "link": "https://n.news.naver.com/mnews/article/052/0002445573?sid=102",
+      "date": "Fri, 11 Dec 2026",
       "keyword": "송도 아파트"
     }
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-11-27 59㎡ 6층 7억 900만 실거래 등록"
+    },
+    {
+      "kind": "down",
+      "tag": "평균 ▼",
+      "text": "59㎡ 6개월 평균 7억 934만 → 7억 933만 (-1만)"
     }
   ]
 }
