@@ -1,12 +1,18 @@
 {
-  "asOf": "2026-12-11",
-  "avg6mo": 70933,
+  "asOf": "2026-12-12",
+  "avg6mo": 70973,
   "trades": [
     {
       "date": "2026-12-05",
       "area": 59.97,
       "floor": "20",
       "price": 72000
+    },
+    {
+      "date": "2026-12-02",
+      "area": 59.97,
+      "floor": "24",
+      "price": 72500
     },
     {
       "date": "2026-11-28",
@@ -316,6 +322,18 @@
   },
   "news": [
     {
+      "title": "상호금융 적기시정 기준 타 업권과 동일해진다",
+      "link": "https://www.asiatime.co.kr/article/20261208500422",
+      "date": "Sat, 12 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "빚에 기댄 수익률…서울 부동산, 대출 70% 끼니 연 12.2%",
+      "link": "https://n.news.naver.com/mnews/article/028/0002836559?sid=101",
+      "date": "Sat, 12 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
       "title": "[도마 위 대출총량제下] 묶어도, 풀어도 문제···차주별 DSR 등 대안 부...",
       "link": "https://www.seoulfn.com/news/articleView.html?idxno=645607",
       "date": "Fri, 11 Dec 2026",
@@ -334,16 +352,28 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "美 연준, 만장일치로 금리 0.25%P 인상…한미 금리차 1%P",
-      "link": "https://n.news.naver.com/mnews/article/011/0004691884?sid=101",
-      "date": "Fri, 11 Dec 2026",
-      "keyword": "부동산 대출 규제"
+      "title": "현금 10억 있어도 15억 집 안 산다?…\"상급지 갈아타기 대안은 '이주비 ...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014379337?sid=101",
+      "date": "Sat, 12 Dec 2026",
+      "keyword": "DSR 규제"
     },
     {
-      "title": "고금리 특수 끝나나 … 환율·금리 변곡점에 선 은행권",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150115.html",
+      "title": "전남 동부권 광양 신축 아파트도 1순위 청약 0.19대 1",
+      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092595",
+      "date": "Sat, 12 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "서울 아파트 10채 중 5채 이상은 월세…전세의 월세화 가속 대비해야 [도...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004692097?sid=110",
+      "date": "Sat, 12 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299201",
       "date": "Fri, 11 Dec 2026",
-      "keyword": "부동산 대출 규제"
+      "keyword": "DSR 규제"
     },
     {
       "title": "고위험 주담대 4배 가중치에도 자본비율 0.03%p↓…금융당국의 취급 억...",
@@ -355,49 +385,25 @@
       "title": "은행들 주담대·전세대출 금리 인하…가계대출 금리 향방은",
       "link": "http://www.4th.kr/news/articleView.html?idxno=2124022",
       "date": "Fri, 11 Dec 2026",
-      "keyword": "DSR 규제"
+      "keyword": "스트레스 DSR"
     },
     {
       "title": "\"정책모기지 금리, 일반 주담대보다 높다\"…보금자리론 판매 급감",
       "link": "https://www.mediapen.com/news/view/1144124",
       "date": "Fri, 11 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "잔금 마련 막막한 수분양자…집단대출 늘어도 아파트 입주 지연",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306347",
-      "date": "Fri, 11 Dec 2026",
       "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "11월 가계대출 5.8조원 증가, 집단대출이 주담대 밀어올려",
-      "link": "http://www.press9.kr/news/articleView.html?idxno=88203",
-      "date": "Fri, 11 Dec 2026",
-      "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "11월 가계대출 5.8조원 증가…주담대는 오히려 확대",
-      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69340",
-      "date": "Fri, 11 Dec 2026",
-      "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "폐가로 방치됐는데 사람은 사는...사고 터지면 책임은 누가? [여기잇슈...",
-      "link": "https://n.news.naver.com/mnews/article/052/0002445573?sid=102",
-      "date": "Fri, 11 Dec 2026",
-      "keyword": "송도 아파트"
     }
   ],
   "alerts": [
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-11-27 59㎡ 6층 7억 900만 실거래 등록"
+      "text": "2026-12-02 59㎡ 24층 7억 2,500만 실거래 등록"
     },
     {
-      "kind": "down",
-      "tag": "평균 ▼",
-      "text": "59㎡ 6개월 평균 7억 934만 → 7억 933만 (-1만)"
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 933만 → 7억 973만 (+40만)"
     }
   ]
 }
