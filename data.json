@@ -1,7 +1,19 @@
 {
-  "asOf": "2026-12-14",
-  "avg6mo": 70859,
+  "asOf": "2026-12-15",
+  "avg6mo": 71093,
   "trades": [
+    {
+      "date": "2026-12-11",
+      "area": 59.97,
+      "floor": "18",
+      "price": 74000
+    },
+    {
+      "date": "2026-12-05",
+      "area": 59.99,
+      "floor": "6",
+      "price": 68700
+    },
     {
       "date": "2026-12-05",
       "area": 59.97,
@@ -121,6 +133,30 @@
       "area": 59.99,
       "floor": "7",
       "price": 67250
+    },
+    {
+      "date": "2026-09-21",
+      "area": 84.97,
+      "floor": "32",
+      "price": 93000
+    },
+    {
+      "date": "2026-09-19",
+      "area": 84.97,
+      "floor": "24",
+      "price": 93500
+    },
+    {
+      "date": "2026-09-13",
+      "area": 59.97,
+      "floor": "24",
+      "price": 74400
+    },
+    {
+      "date": "2026-09-09",
+      "area": 59.97,
+      "floor": "29",
+      "price": 71250
     }
   ],
   "listings": {
@@ -130,83 +166,98 @@
   },
   "news": [
     {
-      "title": "[2026년 결산-은행] 최대 실적 넘어 미래 경쟁력 확보",
-      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669997",
-      "date": "Mon, 14 Dec 2026",
+      "title": "노후보다 내 집…퇴직연금 2.2조 헐어 집 샀다",
+      "link": "https://n.news.naver.com/mnews/article/277/0005856894?sid=101",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "LH “5~6년간 100만가구 공급…공급·자산관리 분리 아직 검토 중”",
-      "link": "https://n.news.naver.com/mnews/article/081/0003708749?sid=101",
-      "date": "Mon, 14 Dec 2026",
+      "title": "AI가 옮기는 예금…은행 유동성 규제 '5%' 여전히 유효할까",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=326838",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "이성훈 LH 사장 \"대출규제 완화? 아직 아냐...자녀가 부모의 부에 결정되...",
-      "link": "https://n.news.naver.com/mnews/article/014/0005618919?sid=101",
-      "date": "Mon, 14 Dec 2026",
+      "title": "집 사려고 깬 퇴직연금, 처음으로 2조원 넘었다",
+      "link": "https://n.news.naver.com/mnews/article/015/0005366013?sid=101",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[단독] “부동산 경매 급증에”…삼성화재, 비대면 경락잔금대출 상품 ...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002736762?sid=101",
-      "date": "Mon, 14 Dec 2026",
+      "title": "캐피탈 자산 11조 늘었는데 할부·리스는 제자리",
+      "link": "https://www.kbanker.co.kr/news/articleView.html?idxno=226684",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "'사장님 대출' 키운 인뱅…빚 갚기 늦춘 사업자 급증",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734523",
-      "date": "Mon, 14 Dec 2026",
+      "title": "집값 앞에 노후자금도 속수무책…3040이 퇴직연금 깨는 이유",
+      "link": "https://n.news.naver.com/mnews/article/015/0005365957?sid=101",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "강남 소형 아파트도 현금 15억원…대출 규제가 높인 청약 문턱",
-      "link": "https://n.news.naver.com/mnews/article/629/0000561573?sid=101",
-      "date": "Mon, 14 Dec 2026",
+      "title": "금융위, 공동대출 특례 요구 ‘거절’…인뱅·저축銀 온도차",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010006040",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "한미 금리 올렸는데 은행주 9% 급락 … 예대마진의 공식이 깨졌다",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450333.html",
-      "date": "Mon, 14 Dec 2026",
+      "title": "웰컴저축은행, AI·고객 행동 데이터 활용 마케팅 성과 인정…3년 연속...",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91566",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[위클리오늘] 고가·고DSR 주담대 문턱 더 높아진다···새해부터 위험...",
-      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805449",
-      "date": "Mon, 14 Dec 2026",
+      "title": "웰컴저축은행, AI 마케팅으로 ‘한국 디지털 광고 대상’ 3년 연속 은상",
+      "link": "https://n.news.naver.com/mnews/article/029/0003064658?sid=101",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[단독] 7억 아파트도 '집주인 대출' … '李 대통령 공인' 매매, 서민 주...",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450091.html",
-      "date": "Mon, 14 Dec 2026",
+      "title": "\"AI 행동데이터로 광고 효율 200% 끌어올렸다\"… 웰컴저축은행, KODAF 3년...",
+      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134133",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "이성훈 LH사장 \"2031년까지 수도권 100만호 공급\"",
-      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269733",
-      "date": "Mon, 14 Dec 2026",
+      "title": "웰컴저축은행, AI 개인화 마케팅으로 KODAF 은상",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571319",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "이성훈 \"LH 분사안 연내 어렵다…검토 아직 부족\"",
-      "link": "https://n.news.naver.com/mnews/article/008/0005455071?sid=101",
-      "date": "Mon, 14 Dec 2026",
+      "title": "웰컴저축은행, AI 마케팅으로 디지털 광고 대상 3년 연속 은상",
+      "link": "https://www.press9.kr/news/articleView.html?idxno=90214",
+      "date": "Tue, 15 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "당국, 장기 고정금리 주담대 확대 추진…금리차 줄어도 은행·차주 부담",
-      "link": "https://www.newspim.com/news/view/20261214000992",
-      "date": "Mon, 14 Dec 2026",
-      "keyword": "스트레스 DSR"
+      "title": "김구라, 일산 식사동 집 내놨다…\"비싸지도 않은데\" 고충 토로",
+      "link": "https://n.news.naver.com/mnews/article/215/0001276338?sid=103",
+      "date": "Tue, 15 Dec 2026",
+      "keyword": "송도 아파트"
     }
   ],
   "alerts": [
     {
-      "kind": "down",
-      "tag": "평균 ▼",
-      "text": "59㎡ 6개월 평균 7억 973만 → 7억 859만 (-114만)"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-11 59㎡ 18층 7억 4,000만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-05 59㎡ 6층 6억 8,700만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-09-13 59㎡ 24층 7억 4,400만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 859만 → 7억 1,093만 (+234만)"
     }
   ]
 }
