@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-15",
-  "avg6mo": 71093,
+  "asOf": "2026-12-16",
+  "avg6mo": 70928,
   "trades": [
     {
       "date": "2026-12-11",
@@ -43,6 +43,12 @@
       "area": 59.97,
       "floor": "8",
       "price": 71000
+    },
+    {
+      "date": "2026-11-24",
+      "area": 101.99,
+      "floor": "24",
+      "price": 105000
     },
     {
       "date": "2026-11-22",
@@ -135,28 +141,118 @@
       "price": 67250
     },
     {
-      "date": "2026-09-21",
+      "date": "2026-07-29",
+      "area": 59.97,
+      "floor": "6",
+      "price": 65200
+    },
+    {
+      "date": "2026-07-28",
       "area": 84.97,
+      "floor": "12",
+      "price": 86500
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 101.99,
+      "floor": "15",
+      "price": 107000
+    },
+    {
+      "date": "2026-07-22",
+      "area": 59.99,
+      "floor": "41",
+      "price": 71000
+    },
+    {
+      "date": "2026-07-18",
+      "area": 59.99,
       "floor": "32",
-      "price": 93000
+      "price": 70000
     },
     {
-      "date": "2026-09-19",
+      "date": "2026-07-16",
       "area": 84.97,
-      "floor": "24",
-      "price": 93500
+      "floor": "31",
+      "price": 90000
     },
     {
-      "date": "2026-09-13",
-      "area": 59.97,
-      "floor": "24",
-      "price": 74400
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
     },
     {
-      "date": "2026-09-09",
+      "date": "2026-07-15",
+      "area": 59.99,
+      "floor": "20",
+      "price": 69000
+    },
+    {
+      "date": "2026-07-14",
       "area": 59.97,
-      "floor": "29",
-      "price": 71250
+      "floor": "35",
+      "price": 73000
+    },
+    {
+      "date": "2026-07-11",
+      "area": 59.97,
+      "floor": "35",
+      "price": 74700
+    },
+    {
+      "date": "2026-07-11",
+      "area": 84.97,
+      "floor": "30",
+      "price": 92000
+    },
+    {
+      "date": "2026-07-09",
+      "area": 59.97,
+      "floor": "40",
+      "price": 75000
+    },
+    {
+      "date": "2026-07-06",
+      "area": 59.99,
+      "floor": "6",
+      "price": 67700
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "12",
+      "price": 72500
+    },
+    {
+      "date": "2026-07-04",
+      "area": 72.99,
+      "floor": "30",
+      "price": 84800
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "9",
+      "price": 71500
+    },
+    {
+      "date": "2026-07-01",
+      "area": 59.99,
+      "floor": "19",
+      "price": 69000
     }
   ],
   "listings": {
@@ -166,98 +262,98 @@
   },
   "news": [
     {
-      "title": "노후보다 내 집…퇴직연금 2.2조 헐어 집 샀다",
-      "link": "https://n.news.naver.com/mnews/article/277/0005856894?sid=101",
-      "date": "Tue, 15 Dec 2026",
+      "title": "금융사 부동산 PF 대출 축소가 부메랑으로…시장 연쇄 부실 확대 우려",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331875",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "AI가 옮기는 예금…은행 유동성 규제 '5%' 여전히 유효할까",
-      "link": "https://www.ppss.kr/news/articleView.html?idxno=326838",
-      "date": "Tue, 15 Dec 2026",
+      "title": "[마켓+] 연말 홀로 '대출 조이기' 나선 우리은행, 왜?",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645979",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "집 사려고 깬 퇴직연금, 처음으로 2조원 넘었다",
-      "link": "https://n.news.naver.com/mnews/article/015/0005366013?sid=101",
-      "date": "Tue, 15 Dec 2026",
+      "title": "스위스 금융당국, 은행·보험사 76곳 기후위험 분석…절반 이상 위험허...",
+      "link": "https://www.impacton.net/news/articleView.html?idxno=31150",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "캐피탈 자산 11조 늘었는데 할부·리스는 제자리",
-      "link": "https://www.kbanker.co.kr/news/articleView.html?idxno=226684",
-      "date": "Tue, 15 Dec 2026",
+      "title": "부동산PF 대출 축소 '부메랑'…보험사 1.4조 줄이면 3조 추가 부실",
+      "link": "https://n.news.naver.com/mnews/article/421/0009348182?sid=101",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "집값 앞에 노후자금도 속수무책…3040이 퇴직연금 깨는 이유",
-      "link": "https://n.news.naver.com/mnews/article/015/0005365957?sid=101",
-      "date": "Tue, 15 Dec 2026",
+      "title": "美은행주 22% 빠져 약세장…'골디락스' 시대 저무나",
+      "link": "https://n.news.naver.com/mnews/article/003/0014386809?sid=104",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "금융위, 공동대출 특례 요구 ‘거절’…인뱅·저축銀 온도차",
-      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010006040",
-      "date": "Tue, 15 Dec 2026",
+      "title": "가계대출 여력 2조원 밑으로…은행권 대출 조이기에 실수요자 부담",
+      "link": "https://www.g-enews.com/view.php?ud=202612161534366857cd0bfacc1c_1",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "웰컴저축은행, AI·고객 행동 데이터 활용 마케팅 성과 인정…3년 연속...",
-      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91566",
-      "date": "Tue, 15 Dec 2026",
+      "title": "강남 이어 분당·과천도 꺾였다…내년 수도권 집값 가를 변수는?",
+      "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514112",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "웰컴저축은행, AI 마케팅으로 ‘한국 디지털 광고 대상’ 3년 연속 은상",
-      "link": "https://n.news.naver.com/mnews/article/029/0003064658?sid=101",
-      "date": "Tue, 15 Dec 2026",
+      "title": "[아주초대석] 신진영 연세대 교수 \"한국 금융에 필요한 건 오래 기다려...",
+      "link": "https://www.ajunews.com/view/20261216090523091",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "\"AI 행동데이터로 광고 효율 200% 끌어올렸다\"… 웰컴저축은행, KODAF 3년...",
-      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134133",
-      "date": "Tue, 15 Dec 2026",
+      "title": "금리 올렸는데 은행주 6.7% 급락…시장은 이자보다 부실을 봤다",
+      "link": "https://www.todayeconomic.com/news/article.html?no=33294",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "웰컴저축은행, AI 개인화 마케팅으로 KODAF 은상",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571319",
-      "date": "Tue, 15 Dec 2026",
+      "title": "웰컴저축은행, 맞춤형 광고 성과 입증…디지털 광고 대상 은상",
+      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906994",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "웰컴저축은행, AI 마케팅으로 디지털 광고 대상 3년 연속 은상",
-      "link": "https://www.press9.kr/news/articleView.html?idxno=90214",
-      "date": "Tue, 15 Dec 2026",
+      "title": "수원 이목지구, 교육·주거 연계 도시개발 추진…공동주택 2,512세대 공급",
+      "link": "https://www.eroun.net/news/articleView.html?idxno=99108",
+      "date": "Wed, 16 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "김구라, 일산 식사동 집 내놨다…\"비싸지도 않은데\" 고충 토로",
-      "link": "https://n.news.naver.com/mnews/article/215/0001276338?sid=103",
-      "date": "Tue, 15 Dec 2026",
-      "keyword": "송도 아파트"
+      "title": "대출 총량을 묶으면 누가 이익을 보는가 [서지용의 금융 톡톡]",
+      "link": "https://n.news.naver.com/mnews/article/119/0003166904?sid=110",
+      "date": "Wed, 16 Dec 2026",
+      "keyword": "스트레스 DSR"
     }
   ],
   "alerts": [
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-12-11 59㎡ 18층 7억 4,000만 실거래 등록"
+      "text": "2026-07-29 59㎡ 6층 6억 5,200만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-12-05 59㎡ 6층 6억 8,700만 실거래 등록"
+      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-09-13 59㎡ 24층 7억 4,400만 실거래 등록"
+      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
     },
     {
-      "kind": "up",
-      "tag": "평균 ▲",
-      "text": "59㎡ 6개월 평균 7억 859만 → 7억 1,093만 (+234만)"
+      "kind": "down",
+      "tag": "평균 ▼",
+      "text": "59㎡ 6개월 평균 7억 1,093만 → 7억 928만 (-165만)"
     }
   ]
 }
