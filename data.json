@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16",
-  "avg6mo": 70928,
+  "asOf": "2026-12-17",
+  "avg6mo": 70991,
   "trades": [
     {
       "date": "2026-12-11",
@@ -19,6 +19,12 @@
       "area": 59.97,
       "floor": "20",
       "price": 72000
+    },
+    {
+      "date": "2026-12-05",
+      "area": 72.99,
+      "floor": "3",
+      "price": 73000
     },
     {
       "date": "2026-12-02",
@@ -139,6 +145,84 @@
       "area": 59.99,
       "floor": "7",
       "price": 67250
+    },
+    {
+      "date": "2026-09-21",
+      "area": 84.97,
+      "floor": "32",
+      "price": 93000
+    },
+    {
+      "date": "2026-09-19",
+      "area": 84.97,
+      "floor": "24",
+      "price": 93500
+    },
+    {
+      "date": "2026-09-13",
+      "area": 59.97,
+      "floor": "24",
+      "price": 74400
+    },
+    {
+      "date": "2026-09-09",
+      "area": 59.97,
+      "floor": "29",
+      "price": 71250
+    },
+    {
+      "date": "2026-08-31",
+      "area": 59.97,
+      "floor": "26",
+      "price": 74000
+    },
+    {
+      "date": "2026-08-29",
+      "area": 59.97,
+      "floor": "14",
+      "price": 70500
+    },
+    {
+      "date": "2026-08-17",
+      "area": 84.97,
+      "floor": "29",
+      "price": 93300
+    },
+    {
+      "date": "2026-08-16",
+      "area": 59.97,
+      "floor": "3",
+      "price": 70500
+    },
+    {
+      "date": "2026-08-14",
+      "area": 59.97,
+      "floor": "8",
+      "price": 71800
+    },
+    {
+      "date": "2026-08-14",
+      "area": 72.99,
+      "floor": "13",
+      "price": 84200
+    },
+    {
+      "date": "2026-08-13",
+      "area": 59.97,
+      "floor": "38",
+      "price": 70000
+    },
+    {
+      "date": "2026-08-08",
+      "area": 59.99,
+      "floor": "5",
+      "price": 67500
+    },
+    {
+      "date": "2026-08-08",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71000
     },
     {
       "date": "2026-07-29",
@@ -262,6 +346,12 @@
   },
   "news": [
     {
+      "title": "[직썰 2026 결산] 순익 25조 시대의 명암…은행권 관통한 '4대 키워드'",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=157208",
+      "date": "Thu, 17 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
       "title": "금융사 부동산 PF 대출 축소가 부메랑으로…시장 연쇄 부실 확대 우려",
       "link": "https://www.thepublic.kr/news/articleView.html?idxno=331875",
       "date": "Wed, 16 Dec 2026",
@@ -286,50 +376,44 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "美은행주 22% 빠져 약세장…'골디락스' 시대 저무나",
-      "link": "https://n.news.naver.com/mnews/article/003/0014386809?sid=104",
-      "date": "Wed, 16 Dec 2026",
-      "keyword": "부동산 대출 규제"
+      "title": "연봉 올라도 대출 덜 나온다…내년 주담대 이렇게 달라진다",
+      "link": "https://n.news.naver.com/mnews/article/005/0001891808?sid=101",
+      "date": "Thu, 17 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[주간 은행권 동향] 은행株 일주일 새 10%대 급락...코픽스 석 달 연속 ...",
+      "link": "https://www.thebigdata.co.kr/view.php?ud=202612170808439510d0a8833aad_23",
+      "date": "Thu, 17 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[2026 더파워 연말결산⑤] 서울 아파트값 8.9% 상승·지방 미분양 5만호...",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=202612141516335630de3f0aa1be_7",
+      "date": "Thu, 17 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "KB금융·하나금융 지금이 기회?... 은행주 가를 핵심 변수 나왔다",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515052",
+      "date": "Thu, 17 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "DB증권 \"은행권, 기업대출 올해 최대폭 증가…순이자마진 내년 1분기 반...",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144466",
+      "date": "Thu, 17 Dec 2026",
+      "keyword": "DSR 규제"
     },
     {
       "title": "가계대출 여력 2조원 밑으로…은행권 대출 조이기에 실수요자 부담",
       "link": "https://www.g-enews.com/view.php?ud=202612161534366857cd0bfacc1c_1",
       "date": "Wed, 16 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "강남 이어 분당·과천도 꺾였다…내년 수도권 집값 가를 변수는?",
-      "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514112",
-      "date": "Wed, 16 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "[아주초대석] 신진영 연세대 교수 \"한국 금융에 필요한 건 오래 기다려...",
-      "link": "https://www.ajunews.com/view/20261216090523091",
-      "date": "Wed, 16 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "금리 올렸는데 은행주 6.7% 급락…시장은 이자보다 부실을 봤다",
-      "link": "https://www.todayeconomic.com/news/article.html?no=33294",
-      "date": "Wed, 16 Dec 2026",
-      "keyword": "DSR 규제"
+      "keyword": "스트레스 DSR"
     },
     {
       "title": "웰컴저축은행, 맞춤형 광고 성과 입증…디지털 광고 대상 은상",
       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906994",
-      "date": "Wed, 16 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "수원 이목지구, 교육·주거 연계 도시개발 추진…공동주택 2,512세대 공급",
-      "link": "https://www.eroun.net/news/articleView.html?idxno=99108",
-      "date": "Wed, 16 Dec 2026",
-      "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "대출 총량을 묶으면 누가 이익을 보는가 [서지용의 금융 톡톡]",
-      "link": "https://n.news.naver.com/mnews/article/119/0003166904?sid=110",
       "date": "Wed, 16 Dec 2026",
       "keyword": "스트레스 DSR"
     }
@@ -338,22 +422,22 @@
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-07-29 59㎡ 6층 6억 5,200만 실거래 등록"
+      "text": "2026-09-13 59㎡ 24층 7억 4,400만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
+      "text": "2026-09-09 59㎡ 29층 7억 1,250만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
+      "text": "2026-08-31 59㎡ 26층 7억 4,000만 실거래 등록"
     },
     {
-      "kind": "down",
-      "tag": "평균 ▼",
-      "text": "59㎡ 6개월 평균 7억 1,093만 → 7억 928만 (-165만)"
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 928만 → 7억 991만 (+63만)"
     }
   ]
 }
