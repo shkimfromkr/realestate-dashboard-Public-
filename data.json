@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "avg6mo": 70991,
   "trades": [
     {
@@ -376,68 +376,53 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "연봉 올라도 대출 덜 나온다…내년 주담대 이렇게 달라진다",
-      "link": "https://n.news.naver.com/mnews/article/005/0001891808?sid=101",
+      "title": "대출은 막혔는데 집값은 올랐다… 2026년 부동산 시장 핫이슈",
+      "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32352",
+      "date": "Fri, 18 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "신분당선 연장부터 GTX-C까지···수원 철도망 확충 속 '수원이목지구...",
+      "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57606",
+      "date": "Fri, 18 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[스타트 경제] 서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전...",
+      "link": "https://n.news.naver.com/mnews/article/052/0002448502?sid=101",
+      "date": "Fri, 18 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "집주인 대출 막히자 세입자 돈 빌린다…강남 집값 떠받치는 ′사금융′",
+      "link": "https://www.newspim.com/news/view/20261217001090",
+      "date": "Fri, 18 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[AJU+MONEY] 경매로 내 집 마련? 낙찰가만 믿었다간 낭패",
+      "link": "https://www.ajunews.com/view/20261217094951293",
       "date": "Thu, 17 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[주간 은행권 동향] 은행株 일주일 새 10%대 급락...코픽스 석 달 연속 ...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612170808439510d0a8833aad_23",
-      "date": "Thu, 17 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "[2026 더파워 연말결산⑤] 서울 아파트값 8.9% 상승·지방 미분양 5만호...",
-      "link": "https://www.thepowernews.co.kr/view.php?ud=202612141516335630de3f0aa1be_7",
-      "date": "Thu, 17 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "KB금융·하나금융 지금이 기회?... 은행주 가를 핵심 변수 나왔다",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515052",
-      "date": "Thu, 17 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "DB증권 \"은행권, 기업대출 올해 최대폭 증가…순이자마진 내년 1분기 반...",
-      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144466",
-      "date": "Thu, 17 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "가계대출 여력 2조원 밑으로…은행권 대출 조이기에 실수요자 부담",
-      "link": "https://www.g-enews.com/view.php?ud=202612161534366857cd0bfacc1c_1",
-      "date": "Wed, 16 Dec 2026",
+      "title": "\"현금 3억대로 방3화2 서울 아파트?\"...신생아 특례로 가능한 '여기' [집...",
+      "link": "https://n.news.naver.com/mnews/article/014/0005621182?sid=101",
+      "date": "Fri, 18 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "웰컴저축은행, 맞춤형 광고 성과 입증…디지털 광고 대상 은상",
-      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906994",
-      "date": "Wed, 16 Dec 2026",
+      "title": "연봉 올라도 대출 덜 나온다…내년 주담대 이렇게 달라진다",
+      "link": "https://n.news.naver.com/mnews/article/005/0001891808?sid=101",
+      "date": "Thu, 17 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
   "alerts": [
     {
-      "kind": "up",
-      "tag": "신규 거래",
-      "text": "2026-09-13 59㎡ 24층 7억 4,400만 실거래 등록"
-    },
-    {
-      "kind": "up",
-      "tag": "신규 거래",
-      "text": "2026-09-09 59㎡ 29층 7억 1,250만 실거래 등록"
-    },
-    {
-      "kind": "up",
-      "tag": "신규 거래",
-      "text": "2026-08-31 59㎡ 26층 7억 4,000만 실거래 등록"
-    },
-    {
-      "kind": "up",
-      "tag": "평균 ▲",
-      "text": "59㎡ 6개월 평균 7억 928만 → 7억 991만 (+63만)"
+      "kind": "note",
+      "tag": "안정",
+      "text": "지난 확인 이후 신규 거래·변동 없음"
     }
   ]
 }
