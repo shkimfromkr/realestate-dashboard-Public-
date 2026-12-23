@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22",
-  "avg6mo": 71009,
+  "asOf": "2026-12-23",
+  "avg6mo": 70928,
   "trades": [
     {
       "date": "2026-12-11",
@@ -147,82 +147,118 @@
       "price": 67250
     },
     {
-      "date": "2026-09-21",
+      "date": "2026-07-29",
+      "area": 59.97,
+      "floor": "6",
+      "price": 65200
+    },
+    {
+      "date": "2026-07-28",
       "area": 84.97,
+      "floor": "12",
+      "price": 86500
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 101.99,
+      "floor": "15",
+      "price": 107000
+    },
+    {
+      "date": "2026-07-22",
+      "area": 59.99,
+      "floor": "41",
+      "price": 71000
+    },
+    {
+      "date": "2026-07-18",
+      "area": 59.99,
       "floor": "32",
-      "price": 93000
-    },
-    {
-      "date": "2026-09-19",
-      "area": 84.97,
-      "floor": "24",
-      "price": 93500
-    },
-    {
-      "date": "2026-09-13",
-      "area": 59.97,
-      "floor": "24",
-      "price": 74400
-    },
-    {
-      "date": "2026-09-09",
-      "area": 59.97,
-      "floor": "29",
-      "price": 71250
-    },
-    {
-      "date": "2026-08-31",
-      "area": 59.97,
-      "floor": "26",
-      "price": 74000
-    },
-    {
-      "date": "2026-08-29",
-      "area": 59.97,
-      "floor": "14",
-      "price": 70500
-    },
-    {
-      "date": "2026-08-17",
-      "area": 84.97,
-      "floor": "29",
-      "price": 93300
-    },
-    {
-      "date": "2026-08-16",
-      "area": 59.97,
-      "floor": "3",
-      "price": 70500
-    },
-    {
-      "date": "2026-08-14",
-      "area": 59.97,
-      "floor": "8",
-      "price": 71800
-    },
-    {
-      "date": "2026-08-14",
-      "area": 72.99,
-      "floor": "13",
-      "price": 84200
-    },
-    {
-      "date": "2026-08-13",
-      "area": 59.97,
-      "floor": "38",
       "price": 70000
     },
     {
-      "date": "2026-08-08",
-      "area": 59.99,
-      "floor": "5",
-      "price": 67500
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
     },
     {
-      "date": "2026-08-08",
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-15",
+      "area": 59.99,
+      "floor": "20",
+      "price": 69000
+    },
+    {
+      "date": "2026-07-14",
       "area": 59.97,
+      "floor": "35",
+      "price": 73000
+    },
+    {
+      "date": "2026-07-11",
+      "area": 59.97,
+      "floor": "35",
+      "price": 74700
+    },
+    {
+      "date": "2026-07-11",
+      "area": 84.97,
+      "floor": "30",
+      "price": 92000
+    },
+    {
+      "date": "2026-07-09",
+      "area": 59.97,
+      "floor": "40",
+      "price": 75000
+    },
+    {
+      "date": "2026-07-06",
+      "area": 59.99,
       "floor": "6",
-      "price": 71000
+      "price": 67700
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "12",
+      "price": 72500
+    },
+    {
+      "date": "2026-07-04",
+      "area": 72.99,
+      "floor": "30",
+      "price": 84800
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "9",
+      "price": 71500
+    },
+    {
+      "date": "2026-07-01",
+      "area": 59.99,
+      "floor": "19",
+      "price": 69000
     }
   ],
   "listings": {
@@ -232,75 +268,75 @@
   },
   "news": [
     {
-      "title": "[2026 은행권 10대 뉴스] 생산적금융 개막·고금리·지배구조 개편…경영...",
-      "link": "https://www.news2day.co.kr/article/20261221500028",
+      "title": "자본규제, 부동산은 조이고 기업금융은 풀어야 [서지용의 금융 톡톡]",
+      "link": "https://n.news.naver.com/mnews/article/119/0003169572?sid=110",
+      "date": "Wed, 23 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "[인뱅 출범 10년] [케이뱅크] 주도권 놓친 '선두주자'…기업금융으로 반...",
+      "link": "https://dealsite.co.kr/articles/174904",
+      "date": "Wed, 23 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "[영국 특징주] 英 증시, 2년 연속 월가 앞질러…AI·크루즈주 '웃고' 건...",
+      "link": "https://www.newspim.com/news/view/20261222001197",
       "date": "Tue, 22 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "[직장금고 열전] 삼성전자 직원은 빚 갚고, SK하이닉스 직원은 집 샀다",
-      "link": "https://dealsite.co.kr/articles/174860",
+      "title": "李, 中企 ‘을들의 연합’ 입법 추진…공동 납품거부도 허용 검토",
+      "link": "https://n.news.naver.com/mnews/article/011/0004695601?sid=100",
       "date": "Tue, 22 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "정보교환 담합, 유능한 영업사원의 딜레마 [지평의 공정거래 Insight]",
-      "link": "https://n.news.naver.com/mnews/article/015/0005368087?sid=102",
-      "date": "Mon, 21 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "기후위기가 금융 손실로…\"은행·보험사 기후위험 정량화 확대\"",
-      "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17857",
-      "date": "Mon, 21 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "‘반 토막’ 이재명 1년 지지율 분석",
-      "link": "https://www.ilyosisa.co.kr/news/article.html?no=259719",
-      "date": "Mon, 21 Dec 2026",
-      "keyword": "부동산 대출 규제"
-    },
-    {
-      "title": "[권대중의 이코노믹뷰] 내년 서울 아파트 시장 '매매 차별화, 전·월세 ...",
-      "link": "https://n.news.naver.com/mnews/article/050/0000114768?sid=101",
+      "title": "李대통령 “대·중소기업 함께 크는 ‘모두의 성장’에 국가 역량 집중...",
+      "link": "https://www.m-economynews.com/news/article.html?no=74720",
       "date": "Tue, 22 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "경기남부 주요 도시 잇는 광역철도 추진…'수원이목지구 디에트르 더 리...",
+      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93355",
+      "date": "Wed, 23 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[SWTV 세상 엿보기] 가계대출 규제, 실수요자의 내 집 마련 길은 열어야",
-      "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065596002192772",
-      "date": "Mon, 21 Dec 2026",
+      "title": "종부세 14억원·다주택자 양도세 완화… 2027년 달라지는 부동산 제도",
+      "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32377",
+      "date": "Wed, 23 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "서울 아파트 11월 직거래 6.8%…중위가 3억4401만원",
-      "link": "https://www.betanews.net/article/view/beta202612210036",
-      "date": "Mon, 21 Dec 2026",
+      "title": "카드론 이용액 10% 줄 때 현금서비스 17% 늘었다",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221315212980395",
+      "date": "Wed, 23 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "내년 고위험 주담대 자본 부담 확대…은행권 대출 공급 기준 세분화",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372544",
-      "date": "Mon, 21 Dec 2026",
+      "title": "기존 주담대에도 강화된 위험가중치 적용…은행권, 내년 수익성 관리 고...",
+      "link": "https://www.newspim.com/news/view/20261222000806",
+      "date": "Wed, 23 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "은행 대출 여력 1.5조 남았지만…새해 '한도 리셋'에도 내 한도는 그대...",
-      "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32375",
-      "date": "Mon, 21 Dec 2026",
+      "title": "[안중열 직썰로 본 2026 부동산] '압박·유예·엇박자' 세 번의 변곡점…...",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=155826",
+      "date": "Wed, 23 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[2026 대출시장 리포트(上)] 가계대출 조였다 풀었다…총량규제 1년 성적...",
-      "link": "https://www.news2day.co.kr/article/20261218500235",
-      "date": "Mon, 21 Dec 2026",
+      "title": "[온누리] 마태효과",
+      "link": "https://sjbnews.com/news/news.php?number=896128",
+      "date": "Tue, 22 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "금리 인상의 두 얼굴…거래 급감 뒤 공급 우려",
-      "link": "https://magazine.hankyung.com/money/article/202611171888c",
-      "date": "Mon, 21 Dec 2026",
+      "title": "5대 은행 대출 한도 1조5000억원 여유…새해 숨통 트이나",
+      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106085",
+      "date": "Tue, 22 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
@@ -308,22 +344,22 @@
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-09-13 59㎡ 24층 7억 4,400만 실거래 등록"
+      "text": "2026-07-29 59㎡ 6층 6억 5,200만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-09-09 59㎡ 29층 7억 1,250만 실거래 등록"
+      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-08-31 59㎡ 26층 7억 4,000만 실거래 등록"
+      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
     },
     {
-      "kind": "up",
-      "tag": "평균 ▲",
-      "text": "59㎡ 6개월 평균 7억 911만 → 7억 1,009만 (+98만)"
+      "kind": "down",
+      "tag": "평균 ▼",
+      "text": "59㎡ 6개월 평균 7억 1,009만 → 7억 928만 (-81만)"
     }
   ]
 }
