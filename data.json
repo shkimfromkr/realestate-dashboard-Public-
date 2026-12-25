@@ -1,7 +1,266 @@
 {
-  "asOf": "2026-12-24",
-  "avg6mo": null,
-  "trades": [],
+  "asOf": "2026-12-25",
+  "avg6mo": 70928,
+  "trades": [
+    {
+      "date": "2026-12-11",
+      "area": 59.97,
+      "floor": "18",
+      "price": 74000
+    },
+    {
+      "date": "2026-12-05",
+      "area": 59.99,
+      "floor": "6",
+      "price": 68700
+    },
+    {
+      "date": "2026-12-05",
+      "area": 59.97,
+      "floor": "20",
+      "price": 72000
+    },
+    {
+      "date": "2026-12-05",
+      "area": 72.99,
+      "floor": "3",
+      "price": 73000
+    },
+    {
+      "date": "2026-12-02",
+      "area": 59.97,
+      "floor": "24",
+      "price": 72500
+    },
+    {
+      "date": "2026-11-28",
+      "area": 59.97,
+      "floor": "12",
+      "price": 71500
+    },
+    {
+      "date": "2026-11-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 70900
+    },
+    {
+      "date": "2026-11-26",
+      "area": 59.97,
+      "floor": "8",
+      "price": 71000
+    },
+    {
+      "date": "2026-11-24",
+      "area": 101.99,
+      "floor": "24",
+      "price": 105000
+    },
+    {
+      "date": "2026-11-22",
+      "area": 59.97,
+      "floor": "41",
+      "price": 72500
+    },
+    {
+      "date": "2026-11-17",
+      "area": 59.97,
+      "floor": "16",
+      "price": 71800
+    },
+    {
+      "date": "2026-11-13",
+      "area": 72.99,
+      "floor": "16",
+      "price": 75500
+    },
+    {
+      "date": "2026-11-13",
+      "area": 72.99,
+      "floor": "13",
+      "price": 83000
+    },
+    {
+      "date": "2026-11-12",
+      "area": 59.97,
+      "floor": "13",
+      "price": 71950
+    },
+    {
+      "date": "2026-11-11",
+      "area": 72.99,
+      "floor": "12",
+      "price": 82000
+    },
+    {
+      "date": "2026-11-06",
+      "area": 59.97,
+      "floor": "27",
+      "price": 72700
+    },
+    {
+      "date": "2026-10-31",
+      "area": 59.97,
+      "floor": "10",
+      "price": 71000
+    },
+    {
+      "date": "2026-10-27",
+      "area": 59.99,
+      "floor": "22",
+      "price": 69000
+    },
+    {
+      "date": "2026-10-27",
+      "area": 59.99,
+      "floor": "30",
+      "price": 69000
+    },
+    {
+      "date": "2026-10-26",
+      "area": 59.99,
+      "floor": "8",
+      "price": 70000
+    },
+    {
+      "date": "2026-10-24",
+      "area": 59.99,
+      "floor": "21",
+      "price": 68000
+    },
+    {
+      "date": "2026-10-24",
+      "area": 59.99,
+      "floor": "21",
+      "price": 68000
+    },
+    {
+      "date": "2026-10-19",
+      "area": 59.97,
+      "floor": "38",
+      "price": 75500
+    },
+    {
+      "date": "2026-10-02",
+      "area": 59.99,
+      "floor": "7",
+      "price": 67250
+    },
+    {
+      "date": "2026-07-29",
+      "area": 59.97,
+      "floor": "6",
+      "price": 65200
+    },
+    {
+      "date": "2026-07-28",
+      "area": 84.97,
+      "floor": "12",
+      "price": 86500
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 101.99,
+      "floor": "15",
+      "price": 107000
+    },
+    {
+      "date": "2026-07-22",
+      "area": 59.99,
+      "floor": "41",
+      "price": 71000
+    },
+    {
+      "date": "2026-07-18",
+      "area": 59.99,
+      "floor": "32",
+      "price": 70000
+    },
+    {
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-15",
+      "area": 59.99,
+      "floor": "20",
+      "price": 69000
+    },
+    {
+      "date": "2026-07-14",
+      "area": 59.97,
+      "floor": "35",
+      "price": 73000
+    },
+    {
+      "date": "2026-07-11",
+      "area": 59.97,
+      "floor": "35",
+      "price": 74700
+    },
+    {
+      "date": "2026-07-11",
+      "area": 84.97,
+      "floor": "30",
+      "price": 92000
+    },
+    {
+      "date": "2026-07-09",
+      "area": 59.97,
+      "floor": "40",
+      "price": 75000
+    },
+    {
+      "date": "2026-07-06",
+      "area": 59.99,
+      "floor": "6",
+      "price": 67700
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "12",
+      "price": 72500
+    },
+    {
+      "date": "2026-07-04",
+      "area": 72.99,
+      "floor": "30",
+      "price": 84800
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "9",
+      "price": 71500
+    },
+    {
+      "date": "2026-07-01",
+      "area": 59.99,
+      "floor": "19",
+      "price": 69000
+    }
+  ],
   "listings": {
     "available": false,
     "count": 0,
@@ -39,33 +298,33 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "'11만 회원' 중개사협회장 \"생존 임계점…실수요자 거래 막는 규제 완화...",
-      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/23/2026122301761.html",
+      "title": "\"아이 3살인데 몸테크?\"...청년들의 새해 주거 고민 해법은[집 나와라 뚝...",
+      "link": "https://n.news.naver.com/mnews/article/014/0005624605?sid=101",
+      "date": "Fri, 25 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[이슈체크] 금정과장 3명 배출한 행시 44회…금융위 금정국장에 이동훈",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=210091",
       "date": "Thu, 24 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "기준금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 떨어진다",
-      "link": "https://n.news.naver.com/mnews/article/014/0005623933?sid=101",
-      "date": "Wed, 23 Dec 2026",
+      "title": "[프로필] '정책통' 이동훈 금융위 금융정책국장",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646839",
+      "date": "Thu, 24 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "서울 집값 11.3% 낮추는 금리 0.75%p…DSR 20% 차주부터 '연체 경고등'",
-      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83400",
-      "date": "Wed, 23 Dec 2026",
+      "title": "[2026 금융권 10대 뉴스] 생산적 금융 닻·AI 해킹 비상…명암 엇갈린 한...",
+      "link": "https://www.press9.kr/news/articleView.html?idxno=90967",
+      "date": "Thu, 24 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 최대 11.3% 하락\"",
-      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135027",
-      "date": "Wed, 23 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "서울 집값 11.3% 낮추는 금리 0.75%p … DSR 20% 차주부터 연체 경고등",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350214.html",
-      "date": "Wed, 23 Dec 2026",
+      "title": "고위험 주담대에 위험가중치 최대 4배…은행 '주담대 장사' 공식이 바뀐...",
+      "link": "https://www.todayeconomic.com/news/article.html?no=33437",
+      "date": "Thu, 24 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
@@ -83,9 +342,19 @@
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-11 59㎡ 18층 7억 4,000만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-05 59㎡ 6층 6억 8,700만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-05 59㎡ 20층 7억 2,000만 실거래 등록"
     }
   ]
 }
