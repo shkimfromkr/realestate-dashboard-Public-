@@ -1,7 +1,152 @@
 {
-  "asOf": "2026-12-27",
-  "avg6mo": null,
-  "trades": [],
+  "asOf": "2026-12-28",
+  "avg6mo": 70911,
+  "trades": [
+    {
+      "date": "2026-12-11",
+      "area": 59.97,
+      "floor": "18",
+      "price": 74000
+    },
+    {
+      "date": "2026-12-05",
+      "area": 59.99,
+      "floor": "6",
+      "price": 68700
+    },
+    {
+      "date": "2026-12-05",
+      "area": 59.97,
+      "floor": "20",
+      "price": 72000
+    },
+    {
+      "date": "2026-12-05",
+      "area": 72.99,
+      "floor": "3",
+      "price": 73000
+    },
+    {
+      "date": "2026-12-02",
+      "area": 59.97,
+      "floor": "24",
+      "price": 72500
+    },
+    {
+      "date": "2026-11-28",
+      "area": 59.97,
+      "floor": "12",
+      "price": 71500
+    },
+    {
+      "date": "2026-11-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 70900
+    },
+    {
+      "date": "2026-11-26",
+      "area": 59.97,
+      "floor": "8",
+      "price": 71000
+    },
+    {
+      "date": "2026-11-24",
+      "area": 101.99,
+      "floor": "24",
+      "price": 105000
+    },
+    {
+      "date": "2026-11-22",
+      "area": 59.97,
+      "floor": "41",
+      "price": 72500
+    },
+    {
+      "date": "2026-11-17",
+      "area": 59.97,
+      "floor": "16",
+      "price": 71800
+    },
+    {
+      "date": "2026-11-13",
+      "area": 72.99,
+      "floor": "16",
+      "price": 75500
+    },
+    {
+      "date": "2026-11-13",
+      "area": 72.99,
+      "floor": "13",
+      "price": 83000
+    },
+    {
+      "date": "2026-11-12",
+      "area": 59.97,
+      "floor": "13",
+      "price": 71950
+    },
+    {
+      "date": "2026-11-11",
+      "area": 72.99,
+      "floor": "12",
+      "price": 82000
+    },
+    {
+      "date": "2026-11-06",
+      "area": 59.97,
+      "floor": "27",
+      "price": 72700
+    },
+    {
+      "date": "2026-10-31",
+      "area": 59.97,
+      "floor": "10",
+      "price": 71000
+    },
+    {
+      "date": "2026-10-27",
+      "area": 59.99,
+      "floor": "22",
+      "price": 69000
+    },
+    {
+      "date": "2026-10-27",
+      "area": 59.99,
+      "floor": "30",
+      "price": 69000
+    },
+    {
+      "date": "2026-10-26",
+      "area": 59.99,
+      "floor": "8",
+      "price": 70000
+    },
+    {
+      "date": "2026-10-24",
+      "area": 59.99,
+      "floor": "21",
+      "price": 68000
+    },
+    {
+      "date": "2026-10-24",
+      "area": 59.99,
+      "floor": "21",
+      "price": 68000
+    },
+    {
+      "date": "2026-10-19",
+      "area": 59.97,
+      "floor": "38",
+      "price": 75500
+    },
+    {
+      "date": "2026-10-02",
+      "area": 59.99,
+      "floor": "7",
+      "price": 67250
+    }
+  ],
   "listings": {
     "available": false,
     "count": 0,
@@ -15,7 +160,13 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "‘제일 두려운 건 미분양, 믿을 건 재건축’…건설 CEO 41%가 꼽은 돌파...",
+      "title": "'기수보단 능력'...이동훈 신임 금융위 금융정책국장 [인사동정]",
+      "link": "https://n.news.naver.com/mnews/article/123/0002396960?sid=101",
+      "date": "Sun, 27 Dec 2026",
+      "keyword": "부동산 대출 규제"
+    },
+    {
+      "title": "“일감 늘리겠다”는 건설사 CEO 0명…AI 데이터센터보다 재건축에 기대...",
       "link": "https://n.news.naver.com/mnews/article/016/0002741859?sid=101",
       "date": "Sun, 27 Dec 2026",
       "keyword": "부동산 대출 규제"
@@ -33,59 +184,63 @@
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "저축銀 대출한도·의무여신 손질 추진…기업금융 영토 넓어지나",
-      "link": "http://www.lkp.news/news/articleView.html?idxno=87528",
-      "date": "Wed, 23 Dec 2026",
-      "keyword": "부동산 대출 규제"
+      "title": "내년 부동산 제도 대폭 손질…세금·대출·청약 달라진다",
+      "link": "https://www.asiatime.co.kr/article/20261228500046",
+      "date": "Mon, 28 Dec 2026",
+      "keyword": "DSR 규제"
     },
     {
-      "title": "5대 은행 대출 여력 2조원 넘게 남아…금리 속속 인하",
-      "link": "https://n.news.naver.com/mnews/article/014/0005624846?sid=101",
-      "date": "Sun, 27 Dec 2026",
+      "title": "[부산ㆍ경남 대학 브리핑 모음(12월28일)] 동아대 학생들, AI로 매장 대기...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241804156670801",
+      "date": "Mon, 28 Dec 2026",
       "keyword": "DSR 규제"
+    },
+    {
+      "title": "[금융 직썰] 세 차례 금리 인상에도 가계빚 48조 늘었다…내년 '대출 한...",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=158385",
+      "date": "Mon, 28 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "추가 분담금에 기부채납까지…울산 지주택 난제",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076222",
+      "date": "Mon, 28 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[올해의 금융권 주요 뉴스 ②] 가계부채 증가세 지속… 당국, '자본건전...",
+      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94564",
+      "date": "Mon, 28 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "\"새해 대출 문 다시 열리나\"…5대 은행, 가계대출 영업 재개 셈법",
+      "link": "https://n.news.naver.com/mnews/article/629/0000565550?sid=101",
+      "date": "Mon, 28 Dec 2026",
+      "keyword": "스트레스 DSR"
     },
     {
       "title": "[주간금융이슈] 연말 총량관리 마무리…새해 은행 대출 문턱 낮아지나",
       "link": "https://www.newspim.com/news/view/20261224000645",
       "date": "Sun, 27 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "'총량 리셋' 앞둔 은행들, 대출 문턱 낮춘다…남은 여력 2.2조",
-      "link": "https://n.news.naver.com/mnews/article/421/0009365880?sid=101",
-      "date": "Sun, 27 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "서울 전셋값 98주째 상승, 오름폭은 87주 만에 가장 작아",
-      "link": "https://www.betanews.net/article/view/beta202612250019",
-      "date": "Sat, 26 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "내 집 마련 막막한 무주택자…집값 변동성 속 생존 전략은",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407358?sid=101",
-      "date": "Sat, 26 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "고위험 주담대에 위험가중치 최대 4배…은행 '주담대 장사' 공식이 바뀐...",
-      "link": "https://www.todayeconomic.com/news/article.html?no=33437",
-      "date": "Thu, 24 Dec 2026",
-      "keyword": "스트레스 DSR"
-    },
-    {
-      "title": "한은 \"기준금리 0.75%p 인상하면 서울 아파트값 2년 후 11.3% 하락\"",
-      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603221",
-      "date": "Thu, 24 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
   "alerts": [
     {
-      "kind": "note",
-      "tag": "안정",
-      "text": "지난 확인 이후 신규 거래·변동 없음"
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-11 59㎡ 18층 7억 4,000만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-05 59㎡ 6층 6억 8,700만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "신규 거래",
+      "text": "2026-12-05 59㎡ 20층 7억 2,000만 실거래 등록"
     }
   ]
 }
