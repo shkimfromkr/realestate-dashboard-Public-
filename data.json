@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-28",
-  "avg6mo": 70911,
+  "asOf": "2026-12-29",
+  "avg6mo": 70928,
   "trades": [
     {
       "date": "2026-12-11",
@@ -145,6 +145,120 @@
       "area": 59.99,
       "floor": "7",
       "price": 67250
+    },
+    {
+      "date": "2026-07-29",
+      "area": 59.97,
+      "floor": "6",
+      "price": 65200
+    },
+    {
+      "date": "2026-07-28",
+      "area": 84.97,
+      "floor": "12",
+      "price": 86500
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 59.97,
+      "floor": "6",
+      "price": 71900
+    },
+    {
+      "date": "2026-07-27",
+      "area": 101.99,
+      "floor": "15",
+      "price": 107000
+    },
+    {
+      "date": "2026-07-22",
+      "area": 59.99,
+      "floor": "41",
+      "price": 71000
+    },
+    {
+      "date": "2026-07-18",
+      "area": 59.99,
+      "floor": "32",
+      "price": 70000
+    },
+    {
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-16",
+      "area": 84.97,
+      "floor": "31",
+      "price": 90000
+    },
+    {
+      "date": "2026-07-15",
+      "area": 59.99,
+      "floor": "20",
+      "price": 69000
+    },
+    {
+      "date": "2026-07-14",
+      "area": 59.97,
+      "floor": "35",
+      "price": 73000
+    },
+    {
+      "date": "2026-07-11",
+      "area": 59.97,
+      "floor": "35",
+      "price": 74700
+    },
+    {
+      "date": "2026-07-11",
+      "area": 84.97,
+      "floor": "30",
+      "price": 92000
+    },
+    {
+      "date": "2026-07-09",
+      "area": 59.97,
+      "floor": "40",
+      "price": 75000
+    },
+    {
+      "date": "2026-07-06",
+      "area": 59.99,
+      "floor": "6",
+      "price": 67700
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "12",
+      "price": 72500
+    },
+    {
+      "date": "2026-07-04",
+      "area": 72.99,
+      "floor": "30",
+      "price": 84800
+    },
+    {
+      "date": "2026-07-04",
+      "area": 59.97,
+      "floor": "9",
+      "price": 71500
+    },
+    {
+      "date": "2026-07-01",
+      "area": 59.99,
+      "floor": "19",
+      "price": 69000
     }
   ],
   "listings": {
@@ -154,75 +268,75 @@
   },
   "news": [
     {
-      "title": "[2026 은행 10대뉴스①] 지배구조·가계대출 손질…생산적금융 '물꼬'",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451361",
-      "date": "Sun, 27 Dec 2026",
+      "title": "이 대통령, 부동산 투기 금융 손질 주문…AI 육성·균형발전도 강조",
+      "link": "https://www.viva100.com/article/20261229500529",
+      "date": "Tue, 29 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "'기수보단 능력'...이동훈 신임 금융위 금융정책국장 [인사동정]",
-      "link": "https://n.news.naver.com/mnews/article/123/0002396960?sid=101",
-      "date": "Sun, 27 Dec 2026",
+      "title": "李 \"부동산 투기 핵심은 금융\"⋯부동산·생산적 금융 대출 차등 검토",
+      "link": "https://n.news.naver.com/mnews/article/031/0001087782?sid=100",
+      "date": "Tue, 29 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "“일감 늘리겠다”는 건설사 CEO 0명…AI 데이터센터보다 재건축에 기대...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002741859?sid=101",
-      "date": "Sun, 27 Dec 2026",
+      "title": "부동산 본PF 연체율 4% 넘었다…4개 분기 연속 상승",
+      "link": "https://n.news.naver.com/mnews/article/028/0002839007?sid=101",
+      "date": "Tue, 29 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "종투사, 부동산 PF 주춤…단기물 1.3조 줄여",
-      "link": "https://n.news.naver.com/mnews/article/011/0004696040?sid=101",
-      "date": "Wed, 23 Dec 2026",
+      "title": "부동산 PF 대출 연체율 9월 말 4.58%로 상승…금융규제 완화 6개월 연장",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861994?sid=101",
+      "date": "Tue, 29 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "\"AI시대 금융 플랫폼 수익 구조 바꿔야\"",
-      "link": "https://n.news.naver.com/mnews/article/015/0005369101?sid=101",
-      "date": "Wed, 23 Dec 2026",
+      "title": "부동산 PF대출 118.4조…금리·공사비 상승에 연체율 올랐다",
+      "link": "https://n.news.naver.com/mnews/article/421/0009369903?sid=101",
+      "date": "Tue, 29 Dec 2026",
       "keyword": "부동산 대출 규제"
     },
     {
-      "title": "내년 부동산 제도 대폭 손질…세금·대출·청약 달라진다",
-      "link": "https://www.asiatime.co.kr/article/20261228500046",
+      "title": "조승환 \"'부모 찬스' 없이 자산 쌓는 사회…계층 사다리 복원해야\"[일문...",
+      "link": "https://n.news.naver.com/mnews/article/014/0005625941?sid=100",
+      "date": "Tue, 29 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[이슈] 총량관리 끝난 은행권···새해 대출 숨통 트일까",
+      "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211481",
+      "date": "Tue, 29 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "[기획] 4대 금융, 내년 실적 변수는?",
+      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670817",
+      "date": "Tue, 29 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "새해 은행 대출 문턱 낮아지나…가계부채 관리·실수요자 보호 '과제'",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213740",
+      "date": "Tue, 29 Dec 2026",
+      "keyword": "DSR 규제"
+    },
+    {
+      "title": "2026 은행리뷰 ➆ 보안 우등생 농협은행의 복병",
+      "link": "https://m.skyedaily.com/news_view.html?ID=316425",
       "date": "Mon, 28 Dec 2026",
       "keyword": "DSR 규제"
     },
     {
-      "title": "[부산ㆍ경남 대학 브리핑 모음(12월28일)] 동아대 학생들, AI로 매장 대기...",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241804156670801",
-      "date": "Mon, 28 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "[금융 직썰] 세 차례 금리 인상에도 가계빚 48조 늘었다…내년 '대출 한...",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=158385",
-      "date": "Mon, 28 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "추가 분담금에 기부채납까지…울산 지주택 난제",
-      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076222",
-      "date": "Mon, 28 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "[올해의 금융권 주요 뉴스 ②] 가계부채 증가세 지속… 당국, '자본건전...",
-      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94564",
-      "date": "Mon, 28 Dec 2026",
-      "keyword": "DSR 규제"
-    },
-    {
-      "title": "\"새해 대출 문 다시 열리나\"…5대 은행, 가계대출 영업 재개 셈법",
-      "link": "https://n.news.naver.com/mnews/article/629/0000565550?sid=101",
+      "title": "'추가 인상' 문구는 빠졌는데…한은이 '인하'를 말하지 않은 이유",
+      "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32416",
       "date": "Mon, 28 Dec 2026",
       "keyword": "스트레스 DSR"
     },
     {
-      "title": "[주간금융이슈] 연말 총량관리 마무리…새해 은행 대출 문턱 낮아지나",
-      "link": "https://www.newspim.com/news/view/20261224000645",
-      "date": "Sun, 27 Dec 2026",
+      "title": "집단대출 풀렸지만…반포 대단지 청약, 자금 조달 관건",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309043",
+      "date": "Mon, 28 Dec 2026",
       "keyword": "스트레스 DSR"
     }
   ],
@@ -230,17 +344,22 @@
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-12-11 59㎡ 18층 7억 4,000만 실거래 등록"
+      "text": "2026-07-29 59㎡ 6층 6억 5,200만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-12-05 59㎡ 6층 6억 8,700만 실거래 등록"
+      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
     },
     {
       "kind": "up",
       "tag": "신규 거래",
-      "text": "2026-12-05 59㎡ 20층 7억 2,000만 실거래 등록"
+      "text": "2026-07-27 59㎡ 6층 7억 1,900만 실거래 등록"
+    },
+    {
+      "kind": "up",
+      "tag": "평균 ▲",
+      "text": "59㎡ 6개월 평균 7억 911만 → 7억 928만 (+17만)"
     }
   ]
 }
